@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Lean's Portfolio</title>
+</head>
+
+<body class="bg-slate-800 text-white">
+    <div id="app">
+
+        <!-- div1 -->
+        <nav class="flex flex-col items-center py-5 px-5 bg-green-600">
+            <div class="flex   ">
+                <div @click="front" class=" mt-4">
+                    <h1 class="text-5xl text-white"><i
+                            class="fa-brands fa-square-web-awesome-stroke"></i>{{message}}</i></h1>
+                </div>
+                <div class=" font-bold text-3xl">
+                    <div class="font-bold text">
+                        <button @click="About" class="text-white hover:bg-lime-800 rounded-xl py-5 px-5">About</button>
+                        <button @click="Service"
+                            class="text-white hover:bg-lime-800 rounded-xl py-5 px-5">Services</button>
+                        <button @click="Skills"
+                            class="text-white hover:bg-lime-800 rounded-xl py-5 px-5">Skills</button>
+                        <button @click="Projects"
+                            class="text-white hover:bg-lime-800 rounded-xl py-5 px-5">Projects</button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+
+
+        <div v-if="almost" class="">
+            <div class="flex flex-col items-center">
+
+                <div class="mt-20 md:flex text-center sm:text-left">
+                    <div class="md:shrink-0">
+                        <img class="h-50 w-full object-cover md:h-full md:w-50" src="never.jpg"
+                            alt="Modern building architecture" />
+                    </div>
+                    <div class="p-8">
+                        <div class="text-sm font-semibold tracking-wide text-indigo-500 uppercase"></div>
+                        <h1 class="font-bold text-6xl mt-3">Experince</h1>
+                        <h1 class="font-bold text-6xl mt-3">the Unique and</h1>
+                        <h1 class="font-bold text-6xl mt-3">Unpredictable Web-Developing.</h1>
+
+                        <div class="mt-5">
+                            <h1 class="font-semibold text-4xl">Apil na! Never Magpadugay-dugay</h1>
+                            <button
+                                class="bg-green-500 py-5 px-5 w-50 font-bold text-2xl rounded-xl mt-4 hover:bg-green-600">Apil
+                                Dayun!</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div>
+
+            </div>
+            <div class="mt-20 md:flex text-center sm:text-left">
+                <div class="mt-50 mb-20 ">
+                    <div>
+                        <h1 class="font-bold text-6xl pl-30 ">Get In Touch</h1>
+                    </div>
+                    <div class="mt-10">
+                        <h1 class="font-ligth text-3xl pl-35">Contact Us Today</h1>
+                    </div>
+                    <div class="mt-10">
+                        <h1 class="font-semibold text-4xl pl-35">Have a question or want to know more about our events?
+                            Feel
+                            free to reach out to us. <br>
+                            We're here to assist you and ensure you have an amazing club experience.</h1>
+                    </div>
+                </div>
+
+            </div>
+
+
+
+
+            <!-- div2 -->
+
+
+
+            <!-- footer -->
+            <div class=" flex justify-around border-4 border-white py-10 px-5">
+                <div class=" pl-10">
+                    <h1 class="font-ligth  text-5xl"><i class="fa-brands fa-square-web-awesome-stroke"></i>Lean V.
+                    </h1>
+                    <ul class="flex mt-10 text-5xl gap-5">
+                        <li><i class="fa-brands fa-square-facebook hover:bg-green-400 rounded-xl"></i></li>
+                        <li><i class="fa-brands fa-instagram hover:bg-green-400 rounded-xl"></i></li>
+                        <li><i class="fa-brands fa-x-twitter hover:bg-green-400 rounded-xl"></i></li>
+                        <li><i class="fa-brands fa-linkedin hover:bg-green-400 rounded-xl"></i></li>
+                    </ul>
+                </div>
+                <div class="font-ligth text-2xl ">
+                    <button @click="Policy" class="hover:text-green-200">Privacy Policy</button><br>
+                    <button @click="Access" class="hover:text-green-200"> Accessibility Statement</button><br>
+                    <button @click="Terms" class="hover:text-green-200">Terms & Conditions</button><br>
+                    <button @cick="Refund" class="hover:text-green-200"> Refund Policy</button><br>
+                </div>
+            </div>
+
+
+
+            <!-- about -->
+            <div v-if="about" class="mb-80 mt-50  flex justify-center">
+                <div class="text-3xl">
+                    <h1 class="font-semibold">Lean Arnel Dzyeron C. Velasco <br>
+                        Age: 20 years old </h1> <br>
+
+
+                    <h1 class="font-semibold">About: </h1>
+                    <br>
+                    <p>
+                        Lean Arnel Dzyeron C. Velasco is a 20-year-old with a passion for
+                        technological arts and creative writing. <br>
+                        He is a Highscool gradute and currently practising Web-Developing in East Watch Services
+                        Philippines . <br>
+                        Lean is known for his innovative thinking, dedication, and <br>
+                        friendly nature.
+                        <br>
+                    </p>
+                    <br>
+
+
+                    <h1 class="font-semibold">Background: </h1>
+                    <br>
+                    <p>
+                        Born and raised in Poblacion, Maragusan. Lean has always been driven by a desire to <br>
+                        make a positive impact on his community through technology. From a young <br>
+                        age, he showed a keen interest in Graphic designing and digital art. Apart from that <br>
+                        he has also have a kee intrerest in Fashion designing
+                        <br>
+                    </p>
+                    <br>
+
+
+
+                    <h1 class="font-semibold"> Interests and Hobbies: </h1>
+                    <br>
+                    <p>
+                        Creating Graphic design for Fashion <br>
+                        Writing short stories and poems <br>
+                        Playing online games with friends <br>
+                        Learning new programming languages <br>
+                    </p>
+                    <br>
+
+
+                    <h1 class="font-semibold">Goals:</h1>
+                    <br>
+                    <p>
+                        <space></space> Lean aspires to complete his degree with honors and <br>
+                        Be one of the Digital fashion designer of <br>
+                        Michael Cinco . <br>
+                        He is committed to lifelong learning and continuous
+                        self-improvement.
+                    </p>
+                </div>
+            </div>
+
+
+            <div v-if="services" class=" pl-10 py-10 px-10 ">
+                <div class="text-4xl">
+                    <div class="flex justify-center">
+                        <h1 class="font-bold text-4xl">Our Services is:</h1>
+                    </div>
+
+                    <h1 class="font-semibold text-4xl mt-10"> User Friendly :</h1>
+                    <p>"We craft user-friendly websites that make it easy for your customers to find what they need, all
+                        <br>
+                        while staying within your budget."
+                    </p>
+
+                    <h1 class="font-semibold text-4xl mt-6">Easy to Use :</h1>
+                    <p>"Get a website that's easy to manage and update, designed with your budget in mind, and built to
+                        <br>
+                        provide a seamless experience for your visitors."
+                    </p>
+
+                    <h1 class="font-semibold text-4xl mt-6">Budget Friendly</h1>
+                    <p>"Affordable web development doesn't mean sacrificing quality. We create user-friendly,
+                        easy-to-navigate websites that fit your budget."</p>
+
+                    <h1 class="font-semibold text-4xl mt-6">Short and Sweet :</h1>
+                    <p> "User-friendly, easy, and budget-friendly web development services to help your business thrive
+                        online!"</p>
+
+                    <h1 class="font-semibold text-4xl mt-6">Benefit-Oriented :</h1>
+                    <p> "Transform your online presence with our user-friendly and easy-to-manage websites, designed to
+                        maximize your impact without breaking the bank."</p>
+
+                </div>
+            </div>
+
+
+            <div v-if="skills" class="flex justify-center mt-30">
+                <div>
+                    <div class="">
+                        <h1 class="font-bold text-4xl">Skill's Ratings:</h1><br>
+                    </div>
+                    <div class="font-semibold text-3xl">
+                        <h1 class="text-yellow-400 mt-7">Tailwind : <br><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></h1>
+                        <h1 class="text-yellow-400 mt-10">Vanilla CSS : <br><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                        </h1>
+                        <h1 class="text-yellow-400 mt-10">BootStrap : <br><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i></h1>
+                        <h1 class="text-yellow-400 mt-10">JavaScript : <br><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></h1>
+                        <h1 class="text-yellow-400 mt-10">Vue : <br><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></h1>
+                    </div>
+                </div>
+            </div>
+
+            <div v-if="projects" class="flex flex-col items-center">
+                <div class="flex">
+                    <div>
+                        <a href="http://127.0.0.1:5500/netflix.html"> <img class=" h-[40vh] rounded-xl pl-20 mt-30"
+                                src="netflix.jpeg" alt=""></a>
+                        <a href="http://127.0.0.1:5500/DOM-OP.HTML/TICTACTOE2.HTML"> <img
+                                class=" h-[40vh] w-[29vw] rounded-xl pl-20 mt-30" src="tictac.jpeg" alt=""></a>
+                    </div>
+                    <div>
+                        <a href="http://127.0.0.1:5500/Phos.html"><img class=" h-[40vh] w-[29vw] rounded-xl pl-20 mt-30"
+                                src="phos.jpeg" alt=""></a>
+                        <a href="http://127.0.0.1:5500/Ecommerce-Exam.html"> <img
+                                class=" h-[40vh] w-[29vw] rounded-xl pl-20 mt-30" src="e-com.jpeg" alt=""></a>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+            <div v-if="policy" class=" flex flex-col items-center mt-30 mb-20">
+                <h1 class="font-bold text-4xl">Privacy Policy</h1>
+                <h1 class="font-semibold text-3xl mt-10">A legal disclaimer</h1>
+                <br>
+                </p>The explanations and information provided on this page are only general and high-level explanations
+                <br>
+                and information on how to write your own document of a Privacy Policy. You should not rely on this <br>
+                article as legal advice or as recommendations regarding what you should actually do, because we <br>
+                cannot know in advance what are the specific privacy policies you wish to establish between your <br>
+                business and your customers and visitors. We recommend that you seek legal advice to help you <br>
+                understand and to assist you in the creation of your own Privacy Policy. <br>
+                <p>
+                    <br>
+                    <br>
+                <h1 class="font-semibold text-3xl">Privacy Policy - the basics</h1>
+                <br>
+                <p>Having said that, a privacy policy is a statement that discloses some or all of the ways a website
+                    <br>
+                    collects, uses, discloses, processes, and manages the data of its visitors and customers. It usually
+                    <br>
+                    also includes a statement regarding the website’s commitment to protecting its visitors’ or <br>
+                    customers’ privacy, and an explanation about the different mechanisms the website is implementing in
+                    <br>
+                    order to protect privacy.
+                </p>
+                <br>
+                <br>
+
+
+
+                <p>Different jurisdictions have different legal obligations of what must be included in a Privacy <br>
+                    Policy. You are responsible to make sure you are following the relevant legislation to your <br>
+                    activities and location.</p>
+                <br><br>
+
+                <h1 class="font-semibold text-3xl">What to include in the Privacy Policy</h1> <br>
+                <p>Generally speaking, a Privacy Policy often addresses these types of issues: the types of information
+                    <br>
+                    the website is collecting and the manner in which it collects the data; an explanation about why is
+                    <br>
+                    the website collecting these types of information; what are the website’s practices on sharing the
+                    <br>
+                    information with third parties; ways in which your visitors and customers can exercise their rights
+                    <br>
+                    according to the relevant privacy legislation; the specific practices regarding minors’ data <br>
+                    collection; and much, much more. <br>
+                </p>
+                <br>
+                <br>
+                <p>To learn more about this, check out our article “Creating a Privacy Policy”.</p>
+            </div>
+
+
+
+
+
+            <div v-if="access" class="flex flex-col items-center text-2xl">
+                <h1 class="font-bold text-4xl"> ​Accessiblity Statement</h1>
+                <p>This statement was last updated on [enter relevant date]. <br>
+                    <br>
+                    We at [enter organization / business name] are working to make our site [enter site name and
+                    address]
+                    <br>
+                    accessible to people with disabilities.
+                </p>
+                <br>
+                <br>
+
+                <h1 class="font-semibold text-4xl">What web accessibility is?</h1>
+                <br>
+                <p>An accessible site allows visitors with disabilities to browse the site with the same or a similar
+                    level
+                    <br>
+                    of ease and enjoyment as other visitors. This can be achieved with the capabilities of the system on
+                    <br>
+                    which the site is operating, and through assistive technologies
+                </p><br>
+                <br>
+
+                <h1 class="font-semibold text-4xl"> Accessibility adjustments on this site</h1>
+                <br>
+                <p>
+                    We have adapted this site in accordance with WCAG [2.0 / 2.1 / 2.2 - select relevant option]
+                    guidelines,
+                    <br>
+                    and have made the site accessible to the level of [A / AA / AAA - select relevant option]. This
+                    site's
+                    <br>
+                    contents have been adapted to work with assistive technologies, such as screen readers and keyboard
+                    use.
+                    <br>
+                    As part of this effort, we have also [remove irrelevant information]: <br>
+
+                    Used the Accessibility Wizard to find and fix potential accessibility issues <br>
+
+                    Set the language of the site <br>
+
+                    Set the content order of the site’s pages <br>
+
+                    Defined clear heading structures on all of the site’s pages <br>
+
+                    Added alternative text to images <br>
+
+                    Implemented color combinations that meet the required color contrast <br>
+
+                    Reduced the use of motion on the site <br>
+
+                    Ensured all videos, audio, and files on the site are accessible <br>
+                    <br>
+                </p>
+                <br>
+                <br>
+                <h1 class="font-semibold text-4xl">
+                    Declaration of partial compliance with the standard <br>
+                    due to third-party content [only add if relevant]
+                </h1>
+                <br>
+                <br>
+                <p>
+                    The accessibility of certain pages on the site depend on contents that do not belong to the <br>
+                    organization, and instead belong to [enter relevant third-party name]. The following pages are
+                    affected
+                    <br>
+                    by this: [list the URLs of the pages]. We therefore declare partial compliance with the standard for
+                    <br>
+                    these pages. <br>
+                    <br>
+                </p>
+
+                <h1 class="font-semibold text-4xl">
+                    Accessibility arrangements in the organization [only add if relevant]</h1> <br>
+                <p>
+                    Enter a description of the accessibility arrangements in the physical offices / branches of your
+                    site's
+                    <br>
+                    organization or business. The description can include all current accessibility arrangements -
+                    starting
+                    <br>
+                    from the beginning of the service (e.g., the parking lot and / or public transportation stations) to
+                    the
+                    <br>
+                    end (such as the service desk, restaurant table, classroom etc.). It is also required to specify any
+                    <br>
+                    additional accessibility arrangements, such as disabled services and their location, and
+                    accessibility
+                    <br>
+                    accessories (e.g. in audio inductions and elevators) available for use] <br>
+                    <br>
+                </p>
+                <h1 class="font-semibold text-4xl">
+                    Requests, issues, and suggestions</h1>
+                <br>
+                <br>
+                <p>
+                    If you find an accessibility issue on the site, or if you require further assistance, you are
+                    welcome to
+                    <br>
+                    contact us through the organization's accessibility coordinator: <br>
+                    <br>
+                    [Name of the accessibility coordinator] <br>
+
+                    [Telephone number of the accessibility coordinator] <br>
+
+                    [Email address of the accessibility coordinator] <br>
+
+                    [Enter any additional contact details if relevant / available] <br>
+
+
+                </p>
+            </div>
+
+
+
+        </div>
+
+    </div>
+
+
+
+
+    <script>
+        Vue.createApp({
+            data() {
+                return {
+                    message: 'Lean V.',
+                    about: false,
+                    services: false,
+                    skills: false,
+                    projects: false,
+                    almost: true,
+                    policy: false,
+                    access: false
+
+
+
+
+
+                }
+
+            },
+            methods: {
+                About() {
+                    this.about = true;
+                    this.skills = false;
+                    this.services = false;
+                    this.almost = false;
+                    this.projects = false;
+                    this.policy = false;
+                    this.access = false;
+                },
+
+                Service() {
+                    this.services = true;
+                    this.about = false;;
+                    this.skills = false;
+                    this.almost = false;
+                    this.projects = false;
+                    this.policy = false;
+                    this.access = false;
+                },
+
+                Skills() {
+                    this.skills = true;
+                    this.services = false;
+                    this.about = false;;
+                    this.almost = false;
+                    this.projects = false;
+                    this.policy = false;
+                    this.access = false;
+                },
+
+                Projects() {
+                    this.projects = true;
+                    this.skills = false;
+                    this.services = false;
+                    this.about = false;;
+                    this.almost = false;
+                    this.policy = false;
+                    this.access = false;
+                },
+
+                front() {
+                    this.almost = true;
+                    this.skills = false;
+                    this.services = false;
+                    this.about = false;;
+                    this.projects = false;
+                    this.policy = false;
+                    this.access = false;
+                },
+
+                Policy() {
+                    this.almost = false;
+                    this.skills = false;
+                    this.services = false;
+                    this.about = false;;
+                    this.projects = false;
+                    this.policy = true;
+                    this.access = false;
+                },
+
+                Access() {
+                    this.almost = false;
+                    this.skills = false;
+                    this.services = false;
+                    this.about = false;;
+                    this.projects = false;
+                    this.policy = false;
+                    this.access = true;
+                }
+
+            }
+        }).mount('#app');
+    </script>
+</body>
+
+</html>

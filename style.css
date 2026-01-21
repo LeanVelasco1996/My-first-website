@@ -1,0 +1,65 @@
+        .main {
+            background-color: rgb(213, 131, 68);
+            padding: 2%;
+            border-top: 5px solid rgb(205, 205, 110);
+        }
+
+        a {
+            color: white;
+            padding: 2%;
+            text-decoration: none
+        }
+
+        .yellow {
+            background-color: rgb(205, 205, 110);
+            color: white !important;
+        }
+
+        .info-box {
+            border: 2px solid black;
+            display: inline-block;
+            height: 200px;
+        }
+
+        .Box-title {
+            background-color: rgb(36, 111, 36);
+            margin: 0;
+            text-align: center;
+            color: white;
+        }
+
+        .info-box2 {
+            border: 2px solid black;
+            display: inline-block;
+            height: 200px;
+            vertical-align: top;
+            padding: 0;
+        }
+
+        .box-title2 {
+            background-color: rgb(36, 111, 36);
+            margin: 0;
+            color: white;
+        }
+
+        .info-box3 {
+            border: 2px solid black;
+            display: inline-block;
+            height: 200px;
+        }
+
+        .box-title3 {
+            background-color: rgb(36, 111, 36);
+            color: white;
+            margin: 0;
+        }
+
+        .main-box {
+            min-width: 800px;
+            display: inline-block
+        }
+
+        .ordered{
+            display: flex;
+            flex-direction: row-reverse;
+        }

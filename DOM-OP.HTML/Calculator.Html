@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="border-3 border-rose-500 rounded-3xl w-100 h-130 bg-rose-500 mx-30 my-30">
+        <input class="px-10 py-10 ml-7  mt-7 border-3 border-rose-500 w-85 h-15 text-2xl rounded-3xl bg-gray-300"
+            id="display" type="text" readonly>
+        <div class="pl-12 px-space-5 py-space-2">
+            <div class="">
+                <button onclick="clearAll()"
+                    class="font-semibold hover:bg-green-700 text-white text-2xl border-3 border-green-700 bg-green-500 py-3 px-6 mt-3 ml-1 rounded-full">c</button>
+                <button onclick="deleteNumber()"
+                    class="font-semibold hover:bg-green-700 text-white text-2xl border-3 border-green-700 bg-green-500 py-3 w-17 px-3 mt-3 ml-1 rounded-full">Del</button>
+                <button onclick="setOperators('%')"
+                    class="font-semibold hover:bg-green-700 text-white text-2xl border-3 border-green-700 bg-green-500 py-3 w-17 px-5 mt-3 ml-1 rounded-full">%</button>
+                <button onclick="setOperator('/')"
+                    class="font-semibold hover:bg-green-700 text-white text-2xl border-3 border-green-700 bg-green-500 py-3 px-6 mt-3 ml-1 rounded-full">/</button>
+                <button onclick="appendNumber('7')"
+                    class="font-semibold hover:bg-green-700 text-white text-2xl border-3 border-green-700 bg-green-500 py-3 px-6 mt-3 ml-1 rounded-xl">7</button>
+                <button onclick="appendNumber('8')"
+                    class="font-semibold hover:bg-green-700 text-white text-2xl border-3 border-green-700 bg-green-500 py-3 px-6 mt-3 ml-1 rounded-xl">8</button>
+                <button onclick="appendNumber('9')"
+                    class="font-semibold hover:bg-green-700 text-white text-2xl border-3 border-green-700 bg-green-500 py-3 px-6 mt-3 ml-1 rounded-xl">9</button>
+                <button onclick="setOperator('*')"
+                    class="font-semibold hover:bg-green-700 text-white text-2xl border-3 border-green-700 bg-green-500 py-3 px-5 mt-3 ml-1 rounded-xl">x</button>
+                <button onclick="appendNumber('4')"
+                    class="font-semibold hover:bg-green-700 text-white text-2xl border-3 border-green-700 bg-green-500 py-3 px-6 mt-3 ml-1 rounded-xl">4</button>
+                <button onclick="appendNumber('5')"
+                    class="font-semibold hover:bg-green-700 text-white text-2xl border-3 border-green-700 bg-green-500 py-3 px-6 mt-3 ml-1 rounded-xl">5</button>
+                <button onclick="appendNumber('6')"
+                    class="font-semibold hover:bg-green-700 text-white text-2xl border-3 border-green-700 bg-green-500 py-3 px-6 mt-3 ml-1 rounded-xl">6</button>
+                <button onclick="setOperator('-')"
+                    class="font-semibold hover:bg-green-700 text-white text-2xl border-3 border-green-700 bg-green-500 py-3 w-16 px-5 mt-3 ml-1 rounded-xl">-</button>
+                <button onclick="appendNumber('1')"
+                    class="font-semibold hover:bg-green-700 text-white text-2xl border-3 border-green-700 bg-green-500 py-3 px-6 w-17 mt-3 ml-1 rounded-xl">1</button>
+                <button onclick="appendNumber('2')"
+                    class="font-semibold hover:bg-green-700 text-white text-2xl border-3 border-green-700 bg-green-500 py-3 px-6 mt-3 ml-1 rounded-xl">2</button>
+                <button onclick="appendNumber('3')"
+                    class="font-semibold hover:bg-green-700 text-white text-2xl border-3 border-green-700 bg-green-500 py-3 px-6 mt-3 ml-1 rounded-xl">3</button>
+                <button onclick="setOperator('+')"
+                    class="font-semibold hover:bg-green-700 text-white text-2xl border-3 border-green-700 bg-green-500 py-3 px-5 mt-3 ml-1 rounded-xl">+</button>
+                <button onclick="appendNumber('0')"
+                    class="font-semibold hover:bg-green-700 text-white text-2xl border-3 border-green-700 bg-green-500 py-3 w-37 px-6 mt-3 ml-1 rounded-xl">0</button>
+                <button onclick="appendDot('.')"
+                    class="font-semibold hover:bg-green-700 text-white text-2xl border-3 border-green-700 bg-green-500 py-3 px-6 mt-3 ml-1 rounded-xl">.</button>
+                <button onclick="calculate()"
+                    class="font-semibold hover:bg-green-700 text-white text-2xl border-3 border-green-700 bg-green-500 py-3 px-5 mt-3 ml-1 rounded-xl">=</button>
+            </div>
+        </div>
+    </div>
+    </div>
+    <script>
+
+
+        let firstNumber = "";
+        let secondNumber = "";
+        let operator = "";
+        let display = document.getElementById('display');
+
+        function appendNumber(num) {
+            if (operator === "") {
+                firstNumber += num;
+                display.value = firstNumber;
+            } else {
+                secondNumber += num;
+                display.value = secondNumber;
+            }
+        }
+
+        function appendDot() {
+            if (operator === "") {
+                if (!firstNumber.includes('.')) {
+                    firstNumber += ".";
+                    display.value = firstNumber;
+                }
+            } else {
+                if (!secondNumber.includes('.')) {
+                    secondNumber += ".";
+                    display.value = secondNumber;
+                }
+            }
+
+        }
+
+        function setOperator(op) {
+            if (firstNumber !== "") {
+                operator = op;
+            }
+        }
+
+        function clearTheDisplay() {
+            numbers.innerText = 0;
+            action = '';
+        }
+
+        function calculate() {
+            let result = 0;
+            let num1 = Number(firstNumber);
+            let num2 = Number(secondNumber);
+
+            if (operator === "+") {
+                result = num1 + num2;
+            } else if (operator === "-") {
+                result = num1 - num2;
+            } else if (operator === "*") {
+                result = num1 * num2;
+            } else if (operator === "/") {
+                result = num1 / num2;
+                if (num2 === 0) {
+                    display.value = "Neverrr Mag Binulok";
+                    return
+                }
+                result = num1 / num2;
+            } else if (operator === '%'){
+                result = num1 % num2;
+            }
+            display.value = result;
+            firstNumber = result, toString();
+            secondNumber = "";
+            operators = "";
+
+        }
+        function clearAll() {
+            firstNumber = "";
+            secondNumber = "";
+            operator = "";
+            display.value = "";
+        }
+
+        function deleteNumber() {
+            if (operator === '') {
+                if (firstNumber.length > 0) {
+                    firstNumber = firstNumber.slice(0, -1);
+                    display.value = firstNumber;
+                }
+            } else {
+                if (secondNumber.length > 0) {
+                    secondNumber = secondNumber.slice(0, -1);
+                    display.value = secondNumber;
+                }
+            }
+        }
+
+  
+
+    </script>
+
+</body>
+
+</html>

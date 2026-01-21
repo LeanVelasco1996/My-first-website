@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="app">
+
+        <div class="flex items-center justify-center h-screen bg-blue-100">
+            <div>
+
+                <div class="grid grid-cols-3 bg-rose-500 p-8 rounded-xl">
+                    <div v-for="(row, rowIndex) in boardCells" :key="rowIndex">
+                        <div v-for="(cell, colIndex) in row" :key="colIndex" @click="cellClicked(rowIndex, colIndex)"
+                            class="flex items-center
+                        justify-center m-2 w-24 h-24 bg-gray-200 rounded-xl shadow-md text-4xl
+                        font-bold cursor-pointer" :class="{
+                            'text-rose-300': cell==='X',
+                            'text-green-300': cell==='O'
+                        }">
+                            {{cell}}
+                        </div>
+                    </div>
+                </div>
+
+                <h1 class="text-center text-3xl font-bold">{{message}}</h1>
+            </div>
+        </div>
+
+    </div>
+    <script>
+        Vue.createApp({
+            data(){
+                return{
+                    boardcells: [
+                        ["","",""],
+                        ["","",""],
+                        ["","",""]
+                    ],
+                    currentPlayer: "X",
+                    message: "Lets Play!"
+                }
+            },
+              methods: {
+
+                cellClicked(row, col) {
+                    if (this.boardCells[row][col] === "") {
+                        this.boardCells[row][col] = this.currentPlayer;
+                        if (this.isWinner(this.currentPlayer)) {
+                            this.message = `Player ${this.currentPlayer} wins!`;
+                            setTimeout(() => {
+                                this.resetTheGame();
+                            }, 1500);
+                        }
+                    }
+                }
+            }
+        }).mount('#app')
+    </script>
+</body>
+
+</html>

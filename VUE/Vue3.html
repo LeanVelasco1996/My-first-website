@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="app">
+        <div class="flex justify-center p-10 ">
+            <div class="  h-auto w-150 rounded-xl">
+                <h1 class="text-center text-3xl font-semibold mt-5 text-emerald-800 ">Class of Defying {{message}}</h1>
+                <div class="flex justify-center">
+                    <button @click="showNa" class="bg-green-200 font-bold py-5 px-5 rounded-full">show</button>
+                    <button @click="hideNa" class="bg-green-200 font-bold py-5 px-5 rounded-full">hide</button>
+                </div>
+                <div v-if="showBtn">
+                    <div class="flex px-5 space-y-2 mt-5 gap-5 font-bold text-2xl" v-for="student in students">
+                        <img class="h-50 w-50 rounded-xl border-5 border-green-600" :src="student.img" alt="">
+                        <h1 class=" mt-20  ">ID.{{student.id}}</h1>
+                        <h1  class="mt-20">{{student.name}}</h1>
+                    </div>
+                    <div class="space-y-2 ">
+    
+                        
+                        <input v-model="newName"
+                        class="border-1 bg-gray-200 text-green-800 mt-2 my-2 mx-2 py-2 px-1 text-2xl font-semibold rounded-2xl hover:bg-green-200"
+                        placeholder="Name Here" type="text"></input>
+                        
+                        <input v-model="imgURL"
+                        class="border-1 bg-gray-200 text-green-800 mt-2 my-2 mx-2 py-2 px-1 text-2xl font-semibold rounded-2xl hover:bg-green-200"
+                        placeholder="URL Here" type="text"></input>
+                        
+                        <button @click="addStudent"
+                        class="border-1 bg-gray-200 text-green-800 mt-2 my-3 mx-2 py-2 px-2 text-2xl font-semibold rounded-2xl">Add</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        Vue.createApp({
+            data() {
+                return {
+                    message: 'Gravity inside the Popcorn',
+                    students: [{id:1, name:'Geo', img:'mamanya.jpg'},
+                    {id:2, name:'Bert', img:'dila.jpg'},
+                    {id:3, name:'joy', img:'b06.jpg'},
+                    ],
+
+                    newName:'',
+                    imgURL:'',
+                    showBtn:false
+                }
+
+            },
+            methods: {
+                addStudent() {
+                    if (this.imgURL !== "") {
+                        this.students.push({name:this.newName , img:this.imgURL});
+                        this.newName = '';
+                        this.imgURL=''
+                    }
+                },
+                showNa(){
+                     this.showBtn = true;
+                },
+                hideNa(){
+                     this.showBtn = false;
+                }
+
+            }
+        }).mount('#app');
+    </script>
+</body>
+
+</html>

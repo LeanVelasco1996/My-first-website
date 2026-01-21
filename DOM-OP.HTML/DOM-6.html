@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="Nav" style="display:none;"class="flex justify-around py-5"  >
+      <nav  class=" bg-emerald-400 py-5" >
+            <div class=" flex justify-between px-10 py-10">
+                <h1
+                    class="font-bold text-3xl bg-clip-text text-transparent bg-gradient-to-r from-teal-200 via-rose-300 to-purple-400">
+                    Lean Design</h1>
+                <ul class="flex justify-center ml-50 gap-15 font-semibold text-2xl">
+                    <li>Home</li>
+                    <li>About</li>
+                    <li>Sign In</li>
+                    <li>Help</li>
+                </ul>
+                <div class="flex">
+                    <img id="profile-pic" class=" w-12 h-12 rounded-full border-5 border-emerald-700"
+                        onclick="showLogout()" src="" alt="">
+                    <div style="display:none;" id="account-modal"
+                        class="h-25 w-30 bg-white rounded-xl bg-white py-2 mt-10 absolute shadow-2xl">
+                        <h1 class="font-semibold ml-5">Account</h1>
+                        <span class="text-gray-500 ml-2"></span>
+                        <button onclick="logout()" id="logout" class="hover:border-t-1 w-26">Log Out</button>
+                    </div>
+                    <h1 class="font-semibold text-2xl ml-7 pt-2">welcome <span id="currentUser"></span> </h1>
+                </div>
+            </div>
+        </nav>
+        <div >
+            <div class=" pt-5 mb-5">
+                <div>
+                    <div class="flex justify-center mt-5">
+                        <div >
+                            <img class="shadow-2xl bg-cover bg-center h-100 w-300 ps-8" src="waves.jpg" alt="">
+                        </div>
+                    </div>
+                    <div class="">
+                        <img class="left-130 top-130 absolute border-3 border-black bg-cover bg-center h-50 w-50 rounded-full" src="tita.jpg" alt="">
+                    </div>
+                </div>
+                <div class="ml-50 mt-8">
+                    <p class="font-semibold text-2xl ml-140 tex-semibold">Maria Sassa Batumbakal</p>
+                    <p class="font-semibold text-(19px) ml-140">1.5 Million Followers</p>
+                    <div class="items center flex justify-end mx-106 gap-2">
+                        <button class="text-white font-semibold text-lg bg-blue-700 rounded-md  -">+ Add to
+                            Story</button>
+                        <button class="text-black font-semibold text-lg bg-gray-300 rounded-md "><i
+                                class="fa-solid fa-pencil"></i>Edit profile</button>
+                        <button><select name="" id="" class="bg-gray-300"></select></button>
+                    </div>
+                    <div class="pt-15">
+                        <hr class="text-gray-500 ml-54 mr-105 border-3">
+                    </div>
+                    <div class="flex justify-between items-center"> 
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+  
+    <div id="Mark" style="display:block;" d class="border-3 border-white flex flex-col items-center shadow w-100 h-90 
+    ml-[80vh] gap-5 mt-45 rounded-xl">
+        <div class="">
+            <h1 class="font-semibold text-2xl pt-5 pl-38">Login</h1>
+        </div>
+        <div class="pl-1 ">
+            <input class="border-3 border-gray-300 h-13 w-95 rounded-xl mt-10" placeholder="Email" type="" id="imput1">
+            <input class="border-3 border-gray-300 h-13 w-95 rounded-xl mt-5" placeholder="Password" type=""
+                id="imput2">
+            <button onclick="Login()"
+                class="border-3 broder-gray-200 h-13 w-95 mt-3 hover rounded-xl bg-blue-500 text-white">
+                Login
+            </button>
+        </div>
+    </div>
+
+    <script src="dompa.js"></script>
+
+</body>
+
+</html>

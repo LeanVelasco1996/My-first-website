@@ -1,0 +1,24 @@
+.facebook-text{
+    color: rgb(37, 37, 250);
+    font-size: 30px;
+    margin-left:400px;
+    margin-top:300px
+
+}
+.connect{
+    color: black;
+}
+.main{
+    display: flex;
+}
+
+
+.card0{
+height:450px;
+width:500px;
+border:solid white;
+border: solid;
+margin-left: 560px;
+margin-top:300px;
+border-radius:10px;
+}

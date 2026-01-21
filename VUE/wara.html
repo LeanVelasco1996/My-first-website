@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>Document</title>
+</head>
+
+<body class="bg-[url(https://images.unsplash.com/photo-1767173582616-df7ce14e874c?q=80&w=2069&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D)] 
+               bg-cover bg-center w-full h-screen absolute mb-[50vh]">
+    <div id="app">
+        <aside
+            class="lg:flex hidden fixed hidden z-10 w-auto group h-screen hover:w-[10vw] duration-500 cursor-pointer bg-white/20 p-3 backdrop-blur flex justify-center">
+            <div class=" text-white font-bold text-3xl mt-5 group-hover:blur-none blur duration-500">
+                <h1 @click="LLA" class="mt-5 text-gray-200 font-bold text-5xl">Home</h1>
+                <h1 @click="ABT" class="mt-5 text-gray-200 font-bold text-5xl">About</h1>
+                <h1 @click="SVC" class="mt-5 text-gray-200 font-bold text-5xl">Services</h1>
+                <h1 @click="SKL" class="mt-5 text-gray-200 font-bold text-5xl">Skills</h1>
+                <h1 @click="PJT" class="mt-5 text-gray-200 font-bold text-5xl">Projects</h1>
+                <h1 @click="CNT" class="mt-5 text-gray-200 font-bold text-5xl">Contact</h1>
+            </div>
+        </aside>
+        <nav class="lg:hidden block fixed backdrop-blur bg-white/20 w-full h-fit py-5">
+            <div class="flex justify-evenly">
+                <h1 @click="About" class="text-gray-200 font-bold text-xl">About</h1>
+                <h1 @click="Services" class="text-gray-200 font-bold text-xl">Services</h1>
+                <h1 @click="Skills" class="text-gray-200 font-bold text-xl">Skills</h1>
+                <h1 @click="Projects" class="text-gray-200 font-bold text-xl">Projects</h1>
+            </div>
+        </nav>
+
+
+
+        <!-- for largescreen -->
+        <div class="w-full h-screen lg:flex hidden justify-center relative items-center flex flex-col">
+            <div v-if="lla">
+                <div class="gap-2 flex">
+                    <div class="w-118 h-73 rounded-4xl bg-[url(https://images.unsplash.com/photo-1542327897-d73f4005b533?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fGFzaWFufGVufDB8fDB8fHww)]
+                                bg-center bg-cover">
+                    </div>
+                    <div class="backdrop-blur bg-white/20 w-120 h-75 rounded-tr-4xl rounded-tl-4xl">
+                        <div class=" flex flex-col mt-15 items-center h-full">
+                            <h1 class="text-6xl font-bold text-gray-300">Lean Velasco</h1>
+                            <div class="mt-5">
+                                <h1 class="text-gray-200  text-3xl ">Full-Stack Web Developing</h1>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="backdrop-blur bg-white/20 w-240 h-75 rounded rounded-bl-4xl rounded-br-4xl rounded-tl-4xl h-auto">
+                    <div class="flex px-10 py-5 ">
+                        <div class="text-white">
+                            <div class=" font-semibold tracking-wide text-indigo-500 uppercase"></div>
+                            <h1 class="font-bold text-6xl mt-3">Experince</h1>
+                            <h1 class="font-bold text-6xl mt-3">the Unique and</h1>
+                            <h1 class="font-bold text-6xl mt-3">Unpredictable Web-Developing.</h1>
+
+                            <div class="mt-5">
+                                <h1 class="font-semibold text-4xl">Apil na! Never Magpadugay-dugay</h1>
+                                <button
+                                    class="bg-green-500 py-5 px-5 w-50 font-bold text-2xl rounded-xl mt-4 hover:bg-green-600">Apil
+                                    Dayun!</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div v-if="abt"
+                class="backdrop-blur bg-white/20 w-240 h-75 rounded rounded-bl-4xl rounded-br-4xl rounded-tl-4xl rounded-tr-4xl h-auto mt-15">
+                <div class="flex px-10 py-5 ">
+                    <div class="text-3xl text-white">
+                        <h1 class="font-semibold">Lean Arnel Dzyeron C. Velasco <br>
+                            Age: 20 years old </h1> <br>
+
+
+                        <h1 class="font-semibold">About: </h1>
+                        <br>
+                        <p>
+                            Lean Arnel Dzyeron C. Velasco is a 20-year-old with a passion for
+                            technological arts and creative writing. <br>
+                            He is a Highscool gradute and currently practising Web-Developing in East Watch Services
+                            Philippines . <br>
+                            Lean is known for his innovative thinking, dedication, and <br>
+                            friendly nature.
+                            <br>
+                        </p>
+                        <br>
+
+
+                        <h1 class="font-semibold">Background: </h1>
+                        <br>
+                        <p>
+                            Born and raised in Poblacion, Maragusan. Lean has always been driven by a desire to <br>
+                            make a positive impact on his community through technology. From a young <br>
+                            age, he showed a keen interest in Graphic designing and digital art. Apart from that <br>
+                            he has also have a kee intrerest in Fashion designing
+                            <br>
+                        </p>
+                        <br>
+
+
+
+                        <h1 class="font-semibold"> Interests and Hobbies: </h1>
+                        <br>
+                        <p>
+                            Creating Graphic design for Fashion <br>
+                            Writing short stories and poems <br>
+                            Playing online games with friends <br>
+                            Learning new programming languages <br>
+                        </p>
+                        <br>
+
+
+                        <h1 class="font-semibold">Goals:</h1>
+                        <br>
+                        <p>
+                            <space></space> Lean aspires to complete his degree with honors and <br>
+                            Be one of the Digital fashion designer of <br>
+                            Michael Cinco . <br>
+                            He is committed to lifelong learning and continuous
+                            self-improvement.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div v-if="svc"
+                class="backdrop-blur bg-white/20 w-240 h-75 rounded rounded-bl-4xl rounded-br-4xl rounded-tl-4xl rounded-tr-4xl h-auto mt-15">
+                <div class="flex px-10 py-5 ">
+                    <div class="text-4xl text-white">
+                        <div class="flex justify-center">
+                            <h1 class="font-bold text-4xl">Our Services is:</h1>
+                        </div>
+
+                        <h1 class="font-semibold text-4xl mt-10"> User Friendly :</h1>
+                        <p>"We craft user-friendly websites that make it easy for your customers to find what they need,
+                            all
+                            <br>
+                            while staying within your budget."
+                        </p>
+
+                        <h1 class="font-semibold text-4xl mt-6">Easy to Use :</h1>
+                        <p>"Get a website that's easy to manage and update, designed with your budget in mind, and built
+                            to
+                            <br>
+                            provide a seamless experience for your visitors."
+                        </p>
+
+                        <h1 class="font-semibold text-4xl mt-6">Budget Friendly</h1>
+                        <p>"Affordable web development doesn't mean sacrificing quality. We create user-friendly,
+                            easy-to-navigate websites that fit your budget."</p>
+
+                        <h1 class="font-semibold text-4xl mt-6">Short and Sweet :</h1>
+                        <p> "User-friendly, easy, and budget-friendly web development services to help your business
+                            thrive
+                            online!"</p>
+
+                        <h1 class="font-semibold text-4xl mt-6">Benefit-Oriented :</h1>
+                        <p> "Transform your online presence with our user-friendly and easy-to-manage websites, designed
+                            to
+                            maximize your impact without breaking the bank."</p>
+
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div v-if="skl"
+                class="backdrop-blur bg-white/20 w-240 h-75 rounded rounded-bl-4xl rounded-br-4xl rounded-tl-4xl rounded-tr-4xl h-auto mt-15">
+                <div class="flex px-10 py-5 ">
+                    <div>
+                        <div class=" text-white">
+                            <h1 class="font-bold text-4xl">Skill's Ratings:</h1><br>
+                        </div>
+                        <div class="font-semibold text-3xl">
+                            <h1 class="text-yellow-400 mt-7">Tailwind : <br><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></h1>
+                            <h1 class="text-yellow-400 mt-10">Vanilla CSS : <br><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i>
+                            </h1>
+                            <h1 class="text-yellow-400 mt-10">BootStrap : <br><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i></h1>
+                            <h1 class="text-yellow-400 mt-10">JavaScript : <br><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></h1>
+                            <h1 class="text-yellow-400 mt-10">Vue : <br><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></h1>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div v-if="pjt"
+                class="backdrop-blur bg-white/20 w-240 h-75 rounded rounded-bl-4xl rounded-br-4xl rounded-tl-4xl rounded-tr-4xl h-auto mt-15">
+                <div class="flex px-10 py-5 ">
+                    <div class="flex gap-8">
+                        <div>
+                            <a href="http://127.0.0.1:5500/netflix.html"> <img
+                                    class="mt-8 bg-center bg-cover w-[40vw] h-[25vh] rounded-2xl" src="netflix.jpeg"
+                                    alt=""></a>
+                            <a href="http://127.0.0.1:5500/DOM-OP.HTML/TICTACTOE2.HTML"> <img
+                                    class="mt-8 bg-center bg-cover w-[40vw] h-[25vh] rounded-2xl" src="tictac.jpeg"
+                                    alt=""></a>
+                        </div>
+                        <div>
+                            <a href="http://127.0.0.1:5500/Phos.html"><img
+                                    class="mt-8 bg-center bg-cover w-[40vw] h-[25vh] rounded-2xl" src="phos.jpeg"
+                                    alt=""></a>
+                            <a href="http://127.0.0.1:5500/Ecommerce-Exam.html"> <img
+                                    class="mt-8 bg-center bg-cover w-[40vw] h-[25vh] rounded-2xl" src="e-com.jpeg"
+                                    alt=""></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div v-if="cnt"
+                class="backdrop-blur bg-white/20 w-240 h-75 rounded rounded-bl-4xl rounded-br-4xl rounded-tl-4xl rounded-tr-4xl h-auto mt-15">
+                <div class="flex px-5 py-5 text-white">
+                    <div class="mt-10 mb-10 ">
+                        <div>
+                            <h1 class="font-bold text-6xl pl-20 ">Get In Touch</h1>
+                        </div>
+                        <div class="mt-10">
+                            <h1 class="font-ligth text-3xl pl-22">Contact Us Today</h1>
+                        </div>
+                        <div class="mt-10">
+                            <h1 class="font-semibold text-4xl pl-22">Have a question or want to know more about our
+                                events?
+                                Feel
+                                free to reach out to us. <br>
+                                We're here to assist you and ensure you have an amazing club experience.</h1>
+                        </div>
+                        <div class=" pl-20 mt-10">
+                            <h1 class="font-ligth  text-5xl"><i class="fa-brands fa-square-web-awesome-stroke"></i>Lean V.
+                            </h1>
+                            <ul class="flex mt-10 text-5xl gap-5">
+                                <li><i class="fa-brands fa-square-facebook hover:bg-green-400 rounded-xl"></i></li>
+                                <li><i class="fa-brands fa-instagram hover:bg-green-400 rounded-xl"></i></li>
+                                <li><i class="fa-brands fa-x-twitter hover:bg-green-400 rounded-xl"></i></li>
+                                <li><i class="fa-brands fa-linkedin hover:bg-green-400 rounded-xl"></i></li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+
+
+        <!-- for smallscreen -->
+        <div class="lg:hidden w-full h-screen flex  justify-center pt-10">
+            <div class="flex flex-col items-center space-y-2">
+                <div class="mt-15 bg-[url(https://images.unsplash.com/photo-1542327897-d73f4005b533?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fGFzaWFufGVufDB8fDB8fHww)] 
+                bg-center bg-cover w-50 h-50 rounded-2xl">
+                </div>
+                <div class="backdrop-blur bg-white/20 w-70 h-auto rounded-2xl flex justify-center py-5">
+                    <div @click="All" class="space-y-3">
+                        <h1 class="text-center font-bold text-gray-200 text-3xl"> Lean Velasco</h1>
+                        <h1 class="font-semibold text-gray-200 text-xl"> FullStack Web Developing</h1>
+                    </div>
+                </div>
+                <div v-if="all"
+                    class="backdrop-blur bg-white/20 w-auto h-auto rounded-2xl flex justify-center py-5 text-center sm:text-left""
+                >
+                    <div class=" text-white py-5 px-5">
+                    <div class=" font-semibold tracking-wide text-indigo-500 uppercase"></div>
+                    <h1 class="font-bold text-6xl mt-3">Experince</h1>
+                    <h1 class="font-bold text-6xl mt-3">the Unique and</h1>
+                    <h1 class="font-bold text-6xl mt-3">Unpredictable Web-Developing.</h1>
+
+                    <div class="mt-5">
+                        <h1 class="font-semibold text-4xl">Apil na! Never Magpadugay-dugay</h1>
+                        <button
+                            class="bg-green-500 py-5 px-5 w-50 font-bold text-2xl rounded-xl mt-4 hover:bg-green-600">Apil
+                            Dayun!</button>
+                    </div>
+                </div>
+            </div>
+            <div v-if="about" class="backdrop-blur bg-white/20 w-70 h-auto rounded-2xl flex justify-center py-5">
+                <div class="text-white py-5 px-5 flex flex-col items-center">
+                    <h1>About</h1>
+                    <br>
+                    <br>
+                    <h1 class="font-semibold">Lean Arnel Dzyeron C. Velasco <br>
+                        Age: 20 years old </h1> <br>
+
+
+                    <h1 class="font-semibold">About: </h1>
+                    <br>
+                    <p>
+                        Lean Arnel Dzyeron C. Velasco is a 20-year-old with a passion for
+                        technological arts and creative writing. <br>
+                        He is a Highscool gradute and currently practising Web-Developing in East Watch Services
+                        Philippines . <br>
+                        Lean is known for his innovative thinking, dedication, and <br>
+                        friendly nature.
+                        <br>
+                    </p>
+                    <br>
+
+
+                    <h1 class="font-semibold">Background: </h1>
+                    <br>
+                    <p>
+                        Born and raised in Poblacion, Maragusan. Lean has always been driven by a desire to <br>
+                        make a positive impact on his community through technology. From a young <br>
+                        age, he showed a keen interest in Graphic designing and digital art. Apart from that
+                        <br>
+                        he has also have a kee intrerest in Fashion designing
+                        <br>
+                    </p>
+                    <br>
+
+
+
+                    <h1 class="font-semibold"> Interests and Hobbies: </h1>
+                    <br>
+                    <p>
+                        Creating Graphic design for Fashion <br>
+                        Writing short stories and poems <br>
+                        Playing online games with friends <br>
+                        Learning new programming languages <br>
+                    </p>
+                    <br>
+
+
+                    <h1 class="font-semibold">Goals:</h1>
+                    <br>
+                    <p>
+                        <space></space> Lean aspires to complete his degree with honors and <br>
+                        Be one of the Digital fashion designer of <br>
+                        Michael Cinco . <br>
+                        He is committed to lifelong learning and continuous
+                        self-improvement.
+                    </p>
+                </div>
+            </div>
+            <div v-if="service" class="backdrop-blur bg-white/20 w-70 h-auto rounded-2xl flex justify-center py-5">
+                <div class="text-white py-5 px-5 flex flex-col items-center">
+                    <div class="flex justify-center">
+                        <h1 class="font-bold text-4xl">Our Services is:</h1>
+                    </div>
+
+                    <h1 class="font-semibold text-4xl mt-10"> User Friendly :</h1>
+                    <p>"We craft user-friendly websites that make it easy for your customers to find what they
+                        need,
+                        all
+                        <br>
+                        while staying within your budget."
+                    </p>
+
+                    <h1 class="font-semibold text-4xl mt-6">Easy to Use :</h1>
+                    <p>"Get a website that's easy to manage and update, designed with your budget in mind, and
+                        built
+                        to
+                        <br>
+                        provide a seamless experience for your visitors."
+                    </p>
+
+                    <h1 class="font-semibold text-4xl mt-6">Budget Friendly</h1>
+                    <p>"Affordable web development doesn't mean sacrificing quality. We create user-friendly,
+                        easy-to-navigate websites that fit your budget."</p>
+
+                    <h1 class="font-semibold text-4xl mt-6">Short and Sweet :</h1>
+                    <p> "User-friendly, easy, and budget-friendly web development services to help your business
+                        thrive
+                        online!"</p>
+
+                    <h1 class="font-semibold text-4xl mt-6">Benefit-Oriented :</h1>
+                    <p> "Transform your online presence with our user-friendly and easy-to-manage websites,
+                        designed
+                        to
+                        maximize your impact without breaking the bank."</p>
+
+                </div>
+            </div>
+            <div v-if="skills" class="backdrop-blur bg-white/20 w-70 h-auto rounded-2xl flex justify-center py-5">
+                <div class="text-white py-5 px-5 flex flex-col items-center">
+                    <div class="">
+                        <h1 class="font-bold text-4xl">Skill's Ratings:</h1><br>
+                    </div>
+                    <div class="font-semibold text-3xl">
+                        <h1 class="text-yellow-400 mt-7">Tailwind : <br><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></h1>
+                        <h1 class="text-yellow-400 mt-10">Vanilla CSS : <br><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                        </h1>
+                        <h1 class="text-yellow-400 mt-10">BootStrap : <br><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i></h1>
+                        <h1 class="text-yellow-400 mt-10">JavaScript : <br><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></h1>
+                        <h1 class="text-yellow-400 mt-10">Vue : <br><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></h1>
+                    </div>
+                </div>
+            </div>
+            <div v-if="project" class="backdrop-blur bg-white/20 w-70 h-auto rounded-2xl flex justify-center py-5">
+                <div class="text-white py-5 px-5 flex flex-col items-center">
+                    <div>
+                        <a href="http://127.0.0.1:5500/netflix.html"> <img
+                                class=" bg-center bg-cover w-50 h-50 rounded-2xl" src="netflix.jpeg" alt=""></a>
+                        <a href="http://127.0.0.1:5500/DOM-OP.HTML/TICTACTOE2.HTML"> <img
+                                class="mt-8 bg-center bg-cover w-50 h-50 rounded-2xl" src="tictac.jpeg" alt=""></a>
+                        <a href="http://127.0.0.1:5500/Phos.html"><img
+                                class="mt-8 bg-center bg-cover w-50 h-50 rounded-2xl" src="phos.jpeg" alt=""></a>
+                        <a href="http://127.0.0.1:5500/Ecommerce-Exam.html"> <img
+                                class="mt-8 bg-center bg-cover w-50 h-50 rounded-2xl" src="e-com.jpeg" alt=""></a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        Vue.createApp({
+            data() {
+                return {
+                    about: false,
+                    service: false,
+                    skills: false,
+                    project: false,
+                    all: true,
+
+
+                    abt: false,
+                    svc: false,
+                    skl: false,
+                    pjt: false,
+                    lla: true,
+                    cnt: false,
+               
+
+
+
+                }
+
+            },
+            methods: {
+                About() {
+                    this.about = true;
+                    this.service = false;
+                    this.skills = false;
+                    this.project = false;
+                    this.all = false;
+                },
+                Services() {
+                    this.service = true;
+                    this.about = false;
+                    this.skills = false
+                    this.project = false;
+                    this.all = false;
+                },
+                Skills() {
+                    this.skills = true;
+                    this.about = false;
+                    this.service = false;
+                    this.project = false;
+                    this.all = false;
+                },
+                Projects() {
+                    this.project = true;
+                    this.skills = false;
+                    this.about = false;
+                    this.service = false;
+                    this.all = false;
+                },
+                All() {
+                    this.all = true;
+                    this.project = false;
+                    this.skills = false;
+                    this.about = false;
+                    this.service = false;
+                },
+
+
+
+
+
+                ABT() {
+                    this.abt = true;
+                    this.svc = false;
+                    this.skl = false;
+                    this.pjt = false;
+                    this.lla = false;
+                    this.cnt = false;
+                },
+                SVC() {
+                    this.abt = false,
+                        this.svc = true,
+                        this.skl = false,
+                        this.pjt = false,
+                        this.lla = false;
+                        this.cnt = false;
+                },
+                SKL() {
+                    this.abt = false,
+                        this.svc = false,
+                        this.skl = true,
+                        this.pjt = false,
+                        this.lla = false;
+                        this.cnt = false;
+                },
+                PJT() {
+                    this.abt = false,
+                        this.svc = false,
+                        this.skl = false,
+                        this.pjt = true,
+                        this.lla = false;
+                        this.cnt = false;
+                },
+                LLA() {
+                    this.abt = false,
+                        this.svc = false,
+                        this.skl = false,
+                        this.pjt = false,
+                        this.lla = true;
+                        this.cnt = false;
+                },
+                CNT() {
+                    this.abt = false,
+                        this.svc = false,
+                        this.skl = false,
+                        this.pjt = false,
+                        this.lla = false;
+                        this.cnt = true;
+                },
+
+
+
+
+
+
+
+
+
+            }
+        }).mount('#app');
+    </script>
+</body>
+
+</html>

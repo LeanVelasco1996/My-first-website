@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=h1, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body>
+    <!-- <div class="">
+        <h1 style="height: 15vh; width: 7vw; border:solid black;" id="text">Shudian</h1>
+        <button onclick="changeColor()">click</button>
+        <button onclick="backtoNormal()">Refresh</button>
+        <script>
+            function changeColor() {
+
+                let content = document.getElementById('text')
+
+                content.style.color = "white"
+                content.innerHTML = "Mareng"
+                text.style.background = "red"
+
+            }
+            function backtoNormal() {
+                let content = document.getElementById('text')
+
+                content.style.color = "white"
+                content.innerHTML = "Shudian"
+                text.style.background = "green"
+            }
+        </script> -->
+
+    </div>
+    <div class="mx-15 px-10">
+        <div class="pt-5">
+            <h1 class="text-2xl">My Cars:<span class="font-semibold" id="cars"></span></h1>
+            <button
+                class="px-5 py-2 mt-5 rounded-full cursor-pointer bg-green-400 hover:bg-green-700 hover:text-white font-semibold"
+                onclick="showCars()">Show my Car</button>
+            <script>
+                let Cars = ['Toyota', 'Mitsubishi', 'Ferrari', 'Mercedes Benz', 'Nissan'];
+                function showCars() {
+                    let textcar = document.getElementById('cars');
+                    textcar.innerHTML = Cars;
+                }
+            </script>
+        </div>
+        <div class="py-5">
+            <input class="h-10 w-100 border-2 border-gray-200" type="text" id="cars">
+            <button onclick="showCars()"
+                class="bg-sky-100 mx-5 my5 px-2 py-2 font-semibold rounded-full cursor-pointer hover:bg-blue-400 hover:text-white">Add
+                another car</button>
+        </div>
+        <script>
+
+            function addCars() {
+                let add = document.getElementById('addCars');
+                let textCar = document.getElementById('cars')
+                let inputCar = add.value;
+
+                if (inputCar) {
+                    Cars.push(inputCar);
+                    showCars();
+                } else {
+                    textar.innerHTML = 'NEverrrr mamislit kung mali'
+                }
+            }
+        </script>
+
+    </div>
+</body>
+
+</html>

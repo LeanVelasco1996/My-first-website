@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+
+    <title>Document</title>
+</head>
+<body>
+    <div id="app">
+        <div class="flex flex-col items-center ">
+            <div class="flex justify-center py-5 px-5  mt-10">
+                <div class="rounded-xl flex flex-col items-center h-auto w-120 py-5 px-5 font-bold bg-gray-200 shadow text-2xl ">
+                    <h1 class="text-2xl">{{message}}</h1>
+                    <div>
+                        <input v-model="name"  class=" bg-white py-3 px-3 mt-5 rounded-xl  "
+                        type="text" placeholder="Enter your Name">
+                    </div>
+                    <div>
+                        <input v-model="email"  class=" bg-white py-3 px-3 mt-5 rounded-xl  "
+                        type="text" placeholder="Enter your Email">
+                    </div>
+                    <div>
+                        <input v-model="address" class=" bg-white py-3 px-3 mt-5 rounded-xl  "
+                        type="text" placeholder="Enter your Address">
+                    </div>
+                   
+                    <div>
+                        <button class="rounded-xl bg-blue-300 py-3 px-3 mt-6 hover:bg-blue-400"@click="filltheblank()">Submit</button>
+                    </div>
+                </div>
+        
+            </div>
+            <div class="mt-20 bg-gray-200">
+                <div class="rounded-xl h-auto w-120 py-5 px-5 font-bold bg-gray-200 shadow text-2xl">
+                    <h1>Name:{{recievedName}}</h1>
+                </div>
+                <div class="rounded-xl h-auto w-120 py-5 px-5 font-bold bg-gray-200 shadow text-2xl">
+                    <h1>Email:{{recievedEmail}}</h1>
+                </div>
+                <div class="rounded-xl h-auto w-120 py-5 px-5 font-bold bg-gray-200 shadow text-2xl">
+                    <h1>Address:{{recievedAddress}}</h1>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+         Vue.createApp({
+            data() {
+                return {
+                    message:'Fill up form',
+                    name:'',
+                    email:'',
+                    address:'',
+
+
+                   recievedName:'',
+                   recievedEmail:'',
+                   recievedAddress:'',
+
+
+                
+                   
+                }
+
+            },
+            methods:{
+                filltheblank(){
+                    this.recievedName = this.name
+                    this.recievedEmail = this.email
+                    this.recievedAddress = this.address
+                }
+                
+                
+            }
+        }).mount('#app');
+    </script>
+</body>
+</html>

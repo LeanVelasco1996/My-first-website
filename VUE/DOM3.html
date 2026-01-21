@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="app">
+        <div class="flex justify-center">
+            <div class="mt-20">
+                <h1 class="font-semibold text-3xl">Pizza price <span>$30</span></h1>
+                <input v-model="pitzz" type="number" name="input1" class="border">
+
+                <h1 class="font-semibold text-3xl">burger price <span>$50</span></h1>
+                <input v-model="burgs" type="number" name="input2" class="border">
+
+                <div class="flex flex-col mt-5">
+                    <button type="button" class="border w-20 rounded" @click="performPayment">Calculator</button>
+                </div>
+                <h1 class="text-2xl mt-5 font-semibold">Subtotal:{{displayTotal}}</h1>
+            </div>
+        </div>
+    </div>
+    <script>
+        Vue.createApp({
+            data() {
+                return {
+                    pizza: 30,
+                    burger: 50,
+                    pitzz: '',
+                    burgs: '',
+                    totalChange: '',
+                    totalPizza: '',
+                    totalBurger: '',
+                    subTotal: '',
+                    displayTotal: '',
+                }
+
+            },
+            methods:{
+
+                performPayment(){
+                    this.totalPizza =  this.pizza * this.input1;
+                    this.totalBurger = this.burger * this.input2;
+                    if(this.pitzz >= 1 || this.burgs >= 1) {
+                      this.displayTotal = this.subTotal = this.totalPizza + this.totalBuger;
+                        
+                    }else {
+                        alert('Insufficient Funds!!');
+                    }
+                }
+            }
+        }).mount('#app');
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+
+    </style>
+</head>
+
+<body>
+    <div class="flex row justify-center ">
+        <div id="calculator" class="mt-30 bg-gray-700 py-10 px-10 rounded-2xl shadow-xl ">
+            <div class="mt-10 flex pl-1">
+                <div id="numbers"
+                    class=" border rounded-md  text-2xl py-[10px] w-80 text-end p-6 bg-white text-4xl font-bold">
+                    0
+                </div>
+            </div>
+            <div class="mt-10">
+                <div class="flex gap-6 text-xl text-black ">
+                    <div
+                        class="key border border-1 border-orange-600 px-5 py-[1px] rounded-full bg-orange-600  hover:bg-gray-800 hover:text-gray-200 transition duration-150 ease-in">
+                        AC
+                    </div>
+                    <div
+                        class="key border border-1 border-orange-600 px-5 py-[1px] rounded-full bg-orange-600 hover:bg-gray-800 hover:text-gray-200 transition duration-150 ease-in">
+                        DEL
+                    </div>
+                    <div
+                        class="key border border-1 border-orange-600 px-5 py-[1px] rounded-full bg-orange-600 hover:bg-gray-800 hover:text-gray-200 transition duration-150 ease-in">
+                        %
+                    </div>
+                    <div
+                        class="key border border-1 border-orange-600 px-6 py-[1px] rounded-full bg-orange-600 hover:bg-gray-800 hover:text-gray-200 transition duration-150 ease-in">
+                        /
+                    </div>
+                </div>
+            </div>
+            <div class="py-3">
+                <div class="flex gap-6 text-xl">
+                    <div
+                        class="key border border-1 px-7  py-[1px] rounded-2xl cursor-pointer bg-white hover:bg-gray-800 hover:text-gray-200 transition duration-150 ease-in">
+                        7
+                    </div>
+                    <div
+                        class="key border border-1 px-7 py-[1px] rounded-2xl  cursor-pointer bg-white hover:bg-gray-800 hover:text-gray-200 transition duration-150 ease-in">
+                        8
+                    </div>
+                    <div
+                        class="key border border-1 px-7 py-[1px] rounded-2xl cursor-pointer bg-white hover:bg-gray-800 hover:text-gray-200 transition duration-150 ease-in">
+                        9
+                    </div>
+                    <div
+                        class="key border border-1 border-orange-600 px-5.5 py-[1px] rounded-full bg-orange-600 cursor-pointer hover:bg-gray-800 hover:text-gray-200 transition duration-150 ease-in">
+                        x
+                    </div>
+                </div>
+            </div>
+            <div class="py-2">
+                <div class="flex gap-6 text-xl">
+                    <div
+                        class="key border border-1 px-7 py-[1px] rounded-2xl cursor-pointer bg-white hover:bg-gray-800 hover:text-gray-200 transition duration-150 ease-in">
+                        4
+                    </div>
+                    <div
+                        class="key border border-1 px-7 py-[1px] rounded-2xl cursor-pointer bg-white hover:bg-gray-800 hover:text-gray-200 transition duration-150 ease-in">
+                        5
+                    </div>
+                    <div
+                        class="key border border-1 px-7 py-[1px] rounded-2xl cursor-pointer bg-white hover:bg-gray-800 hover:text-gray-200 transition duration-150 ease-in">
+                        6
+                    </div>
+                    <div
+                        class="key border border-1 border-orange-600 px-5.5 py-[1px] rounded-full bg-orange-600 cursor-pointer hover:bg-gray-800 hover:text-gray-200 transition duration-150 ease-in">
+                        -
+                    </div>
+                </div>
+            </div>
+            <div class="py-3">
+                <div class="flex gap-6 text-xl">
+                    <div
+                        class="key border border-1 px-7 py-[1px] rounded-2xl cursor-pointer bg-white hover:bg-gray-800 hover:text-gray-200 transition duration-150 ease-in">
+                        1
+                    </div>
+                    <div
+                        class="key border border-1 px-7 py-[1px] rounded-2xl cursor-pointer bg-white hover:bg-gray-800 hover:text-gray-200 transition duration-150 ease-in">
+                        2
+                    </div>
+                    <div
+                        class="key border border-1 px-7 py-[1px] rounded-2xl cursor-pointer bg-white hover:bg-gray-800 hover:text-gray-200 transition duration-150 ease-in">
+                        3
+                    </div>
+                    <div
+                        class="key border border-1 border-orange-600 px-5 py-[1px] rounded-full bg-orange-600 cursor-pointer hover:bg-gray-800 hover:text-gray-200 transition duration-150 ease-in">
+                        +
+                    </div>
+                </div>
+            </div>
+            <div class="py-3">
+                <div class="flex gap-6 text-xl">
+                    <div
+                        class="key border border-1 px-6 py-[1px] rounded-2xl cursor-pointer bg-white hover:bg-gray-800 hover:text-gray-200 transition duration-150 ease-in">
+                        00
+                    </div>
+                    <div
+                        class="key border border-1 px-7 py-[1px] rounded-2xl cursor-pointer bg-white hover:bg-gray-800 hover:text-gray-200 transition duration-150 ease-in">
+                        0
+                    </div>
+                    <div
+                        class="key border border-1 px-7 py-[1px] rounded-2xl cursor-pointer bg-white hover:bg-gray-800 hover:text-gray-200 transition duration-150 ease-in">
+                        .
+                    </div>
+                    <div
+                        class="key border rounded-full cursor-pointer border-3 border-green-700 bg-green-500 transition duration-150 ease-in">
+                        =
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+
+        let calculator = document.getElementById('calculator');
+        let number = document.getElementById('numbers');
+
+        let lastNumber = 0;
+        let firstNumber = 0;
+        let action = '';
+        let shouldClearTheDisplay = false;
+
+        calculator.onclick = calculatorClicked;
+
+        function calculatorClicked(e) {
+            let target = e.target;
+            let text = target.innerText;
+
+            if (text == '0' || text == '1' || text == '2' || text == '3'
+                || text == '4' || text == '5' || text == '6'
+                || text == '7' || text == '8' || text == '9' || text == '00') {
+                appendToTheDisplay(text);
+            }
+            else if (text == 'AC') {
+                clearTheDisplay();
+            }
+            else if (text == '+' || text == '-' || text == 'x' || text == '/') {
+                performAction(text);
+            }
+            else if (text == '=') {
+                showAnswer();
+            }
+            else if (text == 'DEL') {
+                deleteLastNumber();
+            }
+            else if (text == '%') {
+                makePercent();
+            }
+        }
+
+        function appendToTheDisplay(text) {
+            if (numbers.innerText === '0') {
+                numbers.innerText;
+                numbers.innerText = text;
+                console.log('true display');
+            } else {
+                numbers.innerText += text;
+            }
+        }
+        function deleteLastNumber() {
+            if (numbers.innerText) {
+                numbers.innerText = numbers.innerText.slice(0, -1);
+                if (numbers.innerText == '') {
+                    numbers.innerText = '0';
+                }
+            }
+
+            lastNumber = 0;
+            action = '';
+        }
+
+        function clearTheDisplay() {
+            numbers.innerText = '0';
+            action = '';
+        }
+        function performAction(text) {
+            let displayText = numbers.innerText;
+            let displayValue = parseFloat(displayText);
+
+            firstNumber = displayValue;
+            action = text;
+            shouldClearTheDisplay = false;
+            numbers.innerText = 0;
+            console.log('true perform');
+        }
+
+        function showAnswer() {
+            let displayText = numbers.innerText;
+            let displayValue = parseFloat(displayText);
+            let resultValue = 0;
+
+            if (action == '+') {
+                resultValue = firstNumber + displayValue;
+            } else if (action == '-') {
+                resultValue = firstNumber - displayValue;
+            } else if (action == 'x') {
+                resultValue = firstNumber * displayValue;
+            } else if (action == '/') {
+                if (displayValue == '0') {
+                    resultValue = 0;
+                } else {
+                    resultValue = firstNumber / displayValue
+                }
+            }
+
+            numbers.innerText = resultValue;
+            firstNumber = resultValue;
+            action = '';
+            shouldClearTheDisplay = true;
+        }
+
+        function makePercent() {
+            let displayText = numbers.innerText;
+            let displayValue = parseFloat(displayText);
+
+            displayValue = displayValue / 100;
+
+            numbers.innerText = displayValue;
+        }
+
+
+
+    </script>
+</body>
+
+</html>

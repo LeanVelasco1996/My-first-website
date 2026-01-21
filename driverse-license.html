@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>DriverseLicense</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+        </script>
+    <style>
+        .BG {
+            background-image: url(https://th.bing.com/th/id/OIP.m2tOVyPuGopl3Ay3_-7jRgHaHa?w=181&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3);
+
+        }
+        #mars{
+           
+            width: 73vh;
+            height:30vh;
+            right:50vw;
+           
+            
+           
+        }
+        
+        #warp{
+         transform: rotate(270deg); 
+         left: 10px;
+         width:25vh;
+         margin-top:10vh ;
+        
+        
+         
+         
+        
+        }
+
+        
+    </style>
+</head>
+
+<body>
+
+    <div>
+        <div class="d-flex justify-content-center">
+
+            <div class="BG border shadow w-30 mt-5 bg ">
+                <div class="text-center pt-3">
+                    <div class="d-flex justify-content-around">
+                        <img width="120" height="80"
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnAu6KFd3xR-fTbkNds554EgFiZvTVVffNY94bweHvKCtFt3VoGOOgkMNILOcN&s=10"
+                            alt="philippine flag">
+                        <div>
+                            <h3>Republic of the Philippines</h3>
+                            <h4>Departmet of Transportation</h4>
+                            <h4>Land Transportaion Office</h4>
+                            <h3>Non-profesional Driver's License</h3>
+                        </div>
+                        <img height="80"
+                            src="data:image/png;base64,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"
+                            alt="LTO LOGO">
+                    </div>
+                </div>
+                <div class="d-flex">
+                    <div class="d-flex justify-content-between mx-5 my-4 ">
+                        <img height="200" width="170"
+                            src="https://cdn.manilastandard.net/wp-content/uploads/2025/09/IMG_0036-696x455.jpeg"
+                            alt="sara biscaya">
+                    </div>
+                    <div class="pt-4">
+                        <h4>Last Name.First Name.Middle Name</h4>
+                        <h5>Discaya, Sarah, Batumbakal Dimaguiba</h5>
+                        <br>
+                        <div class="">
+                            <h4>Address</h4>
+                            <h5>Prk.Kurigsaw, Poblacion, Maragusan</h5>
+                        </div>
+                    </div>
+                    <div class="pt-4 px-5">
+                        <h4>Nationality</h4>
+                        <h5>filipino/UK(accent)</h5>
+                        <br>
+                        <div>
+                            <h4>Profession</h4>
+                            <h5>Contractor/Celebrity(ghost projects)</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div>
+            <div class="d-flex justify-content-center">
+                <div id="mars" class="border shadow w-1 mt-5 bg ">
+                    <div id="warp"class="">
+                        <h4>III.Organ Donations</h4>
+                        <h6>I will <b>Not</b> donate an Organ</h6>
+                        <h4>IV.<b>In case of Emergency notify</b></h4>
+                        <h6>Martin Romualdez</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+        
+</body>
+
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="app">
+        <div class=" mt-50">
+            <div class="font-bold text-5xl text-green-800 flex flex-col items-center">
+                <h1>Defying {{message}}</h1>
+            </div>
+            <div class="flex justify-center">
+                <div class="h-70 w-100 bg-slate-500 rounded-xl mt-10  border-5 border-purple-900" v-if="Login" >
+                    <div class="flex flex-col items-center mt-3">
+                        <h1 class="font-bold text-2xl ">Log In</h1>
+                        <input v-model="Email" class="border-5 border-green-700 bg-green-200 rounded-xl py-2 px-2 w-80 mt-7" type="" placeholder="Email">
+                        <input v-model="Pass" class="border-5 border-green-700 bg-green-200 rounded-xl py-2 px-2 w-80 mt-3" type="text" placeholder="Password">
+                        <button @click="login"  class="border-5 border-green-700 bg-green-200 rounded-xl py-2 px-2 w-80 mt-7 cursor-pointer hover:bg-green-500 text-2xl font-semibold" >Enter</button>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <div class="flex justify-center "v-if="Logout">
+                    <div class="h-50 w-100 bg-slate-600 rounded-xl mt-10  border-5 border-purple-900" >
+                        <button @click="showDeposit()"
+                        class="font-semibold text-xl mt-10 py-2 px-5 my-2 mx-10 border-3 border-green-700 bg-green-400 rounded-xl hover:bg-green-500 cursor-pointer">Deposit</button>
+                        <button @click="showMenu()"
+                            class="font-semibold text-xl mt-10 py-2 px-5 my-2 mx-8 border-3 border-green-700 bg-green-400 rounded-xl hover:bg-green-500 cursor-pointer">Menu</button>
+                        <button @click="showBalance()"
+                        class="font-semibold text-xl  py-2 px-5 my-2 mx-10 border-3 border-green-700 bg-green-400 rounded-xl hover:bg-green-500 cursor-pointer">Balance</button>
+                        <button @click="logout"
+                            class="font-semibold text-xl  py-2 px-3 my-2 mx-8 border-3 border-green-700 bg-green-400 rounded-xl hover:bg-green-500 cursor-pointer">Log
+                            Out</button>
+                        </div>
+                    </div>
+            </div>
+
+
+        </div>
+        <div v-if="showDPST">
+            <div class="flex justify-center">
+                <div class="w-100 bg-slate-600 rounded-xl mt-5  py-2 px-5 my-2 mx-8  border-5 border-purple-900">
+                    <div
+                    class="border-5 Font-semibold text-xl mt-10 py-2 px-5 my-2 mx-8 border-3 border-green-700 bg-green-400 rounded-xl">
+                    Amount:</div>
+                    <div>
+                        <button
+                        class="font-semibold text-xl  py-2 px-5 my-2 mx-8 border-3 border-green-700 bg-green-400 rounded-xl hover:bg-green-500 cursor-pointer">Add</button>
+                        <button @click="showBack()"
+                        class="font-semibold text-xl  py-2 px-5 my-2 mx-8 border-3 border-green-700 bg-green-400 rounded-xl hover:bg-green-500 cursor-pointer">Back</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div v-if="showMN">
+            <div class="flex justify-center">
+                <div class="w-100 bg-slate-600 rounded-xl mt-5  py-2 px-5 my-2 mx-8  border-5 border-purple-900">
+                    <div>
+                        <div>
+                            <button
+                            class="font-semibold text-xl  py-2 px-5 my-2 mx-8 border-3 border-green-700 bg-green-400 rounded-xl hover:bg-green-500 cursor-pointer">Settings</button>
+                            <button
+                            class="font-semibold text-xl  py-2 px-5 my-2 mx-8 border-3 border-green-700 bg-green-400 rounded-xl hover:bg-green-500 cursor-pointer">About</button>
+                            <button
+                            class="font-semibold text-xl  py-2 px-5 my-2 mx-8 border-3 border-green-700 bg-green-400 rounded-xl hover:bg-green-500 cursor-pointer">Contact</button>
+                            <button @click="backMn()"
+                            class="font-semibold text-xl  py-2 px-5 my-2 mx-8 border-3 border-green-700 bg-green-400 rounded-xl hover:bg-green-500 cursor-pointer">Back</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div v-if="showBLNC">
+            <div class="flex justify-center">
+                <div class="w-100 bg-slate-600 rounded-xl mt-5  py-2 px-5 my-2 mx-8  border-5 border-purple-900">
+                    <div
+                    class="border-5 Font-semibold text-xl mt-10 py-2 px-5 my-2 mx-8 border-3 border-green-700 bg-green-400 rounded-xl">
+                    Balance:$100.000.00</div>
+                    <div>
+                        <button
+                        class="font-semibold text-xl  py-2 px-5 my-2 mx-8 border-3 border-green-700 bg-green-400 rounded-xl hover:bg-green-500 cursor-pointer">Add</button>
+                        <button @click="backBlnc()"
+                        class="font-semibold text-xl  py-2 px-5 my-2 mx-8 border-3 border-green-700 bg-green-400 rounded-xl hover:bg-green-500 cursor-pointer">Back</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        Vue.createApp({
+            data() {
+                return {
+                    message: 'Gravity',
+                    showDPST: false,
+                    showMN: false,
+                    showBLNC: false,
+                    Login: true,
+                    Logout:false,
+
+                    Email:"",
+                    Pass:"",
+                   
+
+
+
+                }
+
+            },
+            methods: {
+                showDeposit() {
+                    this.showDPST = true;
+                    this.Logout = false;
+                },
+                showBack() {
+                    this.showDPST = false;
+                    this.Logout = true;
+                },
+                showMenu() {
+                    this.showMN = true;
+                    this.Logout = false;
+                },
+                backMn() {
+                    this.showMN = false;
+                    this.Logout = true;
+                },
+                showBalance() {
+                    this.showBLNC = true;
+                    this.Logout = false;
+                },
+                backBlnc() {
+                    this.showBLNC = false;
+                    this.Logout = true;
+                },
+                login(){
+                    if(this.Email==='leanvee1996' && this.Pass==='mamamo'){
+                        this.Login = false;
+                        this.Logout = true;
+                        alert('¡Eres bueno, pero idiota!')
+                       
+                    }else{
+                        alert('estás loco, eres tonto e inútil')
+                    }
+                },
+                logout(){
+                          this.Login = true;
+                          this.Logout = false;
+                          alert('adiós bruja')
+                }
+               
+
+
+            }
+        }).mount('#app');
+    </script>
+    </div>
+</body>
+
+</html>

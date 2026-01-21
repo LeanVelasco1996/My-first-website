@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Arvora</title>
+    <style>
+        body {
+            background-color: antiquewhite;
+        }
+
+        .nav {
+            width: 100%; 
+            margin: 0;
+            padding: 0;
+        }
+
+        .navMain {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .navName {
+           display: flex;
+            align-items: center;
+            position: absolute;
+            z-index: 50;
+            margin-top: 95px;
+            background-color: rgba(255, 255, 255, 0.696);
+            backdrop-filter: blur(3px);
+            padding-left: 30px;
+            padding-right: 30px;
+            border-radius: 100px ;
+        }
+
+        .navInfo {
+            display: flex;
+            gap: 15px;
+            margin-left: 40px;
+        }
+
+        .book {
+            margin-left: 80px;
+            background-color: black;
+            color: white;
+            padding-left: 20px;
+            padding-right: 20px;
+            border-radius: 100px;
+            cursor: pointer;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+        .book:hover{
+            letter-spacing: 1px;
+        }
+
+        .image{
+            width: 100vw;
+            height: 100vh;
+            border-radius:50px;
+        }
+        .renewable{
+            position:relative;
+            display: flex;
+            flex-direction:row-reverse ;
+            margin-top: 240px;
+        }
+        .renewable{
+            font-family: Arial, Helvetica, sans-serif;
+            color: white;
+            max-width: 300px;
+            text-align: end;
+            margin-right: 120px;
+            line-height: 1.6rem;
+            position: absolute;
+            bottom: 300px;
+            right: 100px;
+        }
+
+        .getstarted{
+            background-color: white;
+            position: absolute;
+            bottom: 100px;
+            margin-left:110px ;
+            padding:0 27px;
+            border-radius: 50px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .getstarted:hover{
+            letter-spacing: 0.5px;
+            background-color: black;
+            color: white;
+        }
+        
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="nav">
+            <div class="navMain">
+                <div class="navName">
+
+                    <h1>Arvora</h1>
+
+                    <ul type="none" class="navInfo">
+                        <li>Home</li>
+                        <li>About</li>
+                        <li>Service</li>
+                        <li>Blog</li>
+                        <li><select name="" id="select">
+                                <option value="">Pages</option>
+                                <option value="">Service details</option>
+                                <option value="">Blog details</option>
+                            </select></li>
+                        <li>Contact</li>
+                    </ul>
+
+                    <div class="book">
+                        <p>Book a meeting</p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </nav>
+    <div>
+        <div>
+            <img src="https://images.unsplash.com/photo-1560238786-aa5717f6ba63?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D "
+            alt="flower" class="image">
+        </div>
+        <div class="renewable">
+            <p>
+                Renewable and sustain <br> energy sources for a better & <br> the greener future
+            </p>
+        </div>
+        <div class="getstarted">
+            <p>
+                Get Started
+            </p>
+        </div>
+    </div>
+</body>
+
+</html>

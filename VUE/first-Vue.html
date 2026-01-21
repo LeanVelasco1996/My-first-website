@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="app">
+        <div class="flex justify-center p-10 ">
+            <div class="bg-green-400  h-auto w-80 rounded-xl">
+                <h1 class="text-center text-3xl font-semibold mt-5 text-emerald-800 ">Fruits {{message}}</h1>
+                <ul class=" space-y-2 mt-5">
+                    <li v-for="fruit in fruits"
+                    class="border-1 bg-gray-200 text-green-800 mt-3 my-2 mx-2 py-2 px-2 text-2xl font-semibold rounded-2xl hover:bg-green-200 ">
+                    {{fruit}}
+                    </li>
+                </ul>
+                <div class="space-y-2 ">
+                    <input v-model="newFruit" class="border-1 bg-gray-200 text-green-800 mt-2 my-2 mx-2 py-2 px-1 text-2xl font-semibold rounded-2xl hover:bg-green-200" placeholder="Add Here" type="text"></input>
+                    <button @click="addFruit"  class="border-1 bg-gray-200 text-green-800 mt-2 my-3 mx-2 py-2 px-2 text-2xl font-semibold rounded-2xl">Add</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        Vue.createApp({
+            data(){
+                return{
+                    message:'lists',
+                    fruits: ['Apple','Banana','Mango','Orange'],
+                    newFruit:" "
+
+                }
+            },
+            methods:{
+                addFruit(){
+                    if(this.newFruit !==""){
+                        this.fruits.push(this.newFruit);
+                        this.newFruit == "";
+                    }
+                }
+            }
+        }).mount('#app');
+    </script>
+
+</body>
+
+</html>
+

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <div class="flex justify-center">
+        <form class="mt-20 bg-gray-100 w-120 h-80 p-5 rounded-xl shadow-lg">
+            <input type="text" id="firstName" name="firstName" placeholder="Firstname"
+                class="border rounded-lg pl-5 text-2xl py-[3px] w-110">
+            <input type="text" id="lastName" name="lastName" placeholder="Lastname"
+                class="border rounded-lg pl-5 text-2xl mt-3 py-[3px] w-110">
+            <div>
+                <button type="button"
+                    class="border bg-gray-300 px-5 py-2 mt-3 rounded-sm hover:bg-gray-800 hover:text-gray-200 transition duration-150 ease-in"
+                    onclick="display()">Submit</button>
+            </div>
+            <div class="mt-10">
+                <h1 class="text-2xl">Your text will appear here:</h1>
+                <h1 id="result" class="text-4xl border w-110 h-12 rounded-lg pl-5 bg-gray-300 "></h1>
+
+            </div>
+        </form>
+    </div>
+
+    <script>
+        function display(){
+            let input = document.getElementById('firstName').value;
+            let input2 = document.getElementById('lastName').value;
+            let result =input + input2;
+            if(input && input2){
+            document.getElementById('result').textContent = result;
+            }else{
+                document.getElementById('result').textContent = 'Fill up all fields';
+
+            }
+        }
+    </script>
+</body>
+
+</html>

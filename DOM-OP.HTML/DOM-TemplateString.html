@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- simple nav -->
+    <nav id="nav"></nav>
+
+    <!-- simple main -->
+    <main id="main"></main>
+
+    <!-- template -->
+    <script>
+        let nav = document.getElementById('nav');
+        nav.innerHTML = `
+            <div class="flex justify-around bg-teal-400 items-center py-7">
+            <div class="flex gap-3">
+                <img class="h-15 w-15 border-2 rounded-full " src="sass.jpg">
+               <div class=" font-bold text-3xl pt-3" 
+                  >Abas Concept</div>
+             </div>
+              <div>
+                <ul class="flex font-semibold text-2xl gap-10">
+                    <li>Home</li>
+                    <li>About</li>
+                    <li>Contact</li>
+                </ul>
+              </div>
+            </div>
+        `;
+
+        let main = document.getElementById('main')
+        main.innerHTML = `
+        <div>
+            <div class="flex justify-center ">
+               <div class="mx-25 my-20">
+                   <img class=" border-1 border-teal-400 rounded-xl" src="waves.jpg">
+               </div>
+            </div>
+        </div>
+        `;
+    </script>
+
+
+</body>
+
+</html>

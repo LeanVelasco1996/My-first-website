@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="ml-50 border-2 border-gray-200 border-gray-200 w-80 py-15 px-13">
+        <div>
+            <h1>Ordered List <span class="" id="fruit"></span></h1>
+        </div>
+        <div>
+            <input class="px-5 py-1 border-2 border-black" type="" id="fruit">
+            <button onclick="addfruit()"
+                class="px-5 py-2 mt-5 rounded-full cursor-pointer bg-green-400 hover:bg-green-700 hover:text-white font-semibold ">submit</button>
+        </div>
+        <script>
+          let listofFruits = document.getElementById('fruits')
+          let arrayFruits = [
+                "Apple",
+                "Watermelon",
+                "Banana"
+          ]
+          listofFruits.innerHTML = arrayFruits.join('<br>');
+          function addfruit(){
+            let input = document.getElementById("input1").value;
+            let i = 0;
+
+            while(i < 1){
+                arrayFruits.push(input);
+                i++;
+            }
+            listofFruits.innerHTML = arrayFruits.join("<br>")
+          }
+
+     
+        </script>
+    </div>
+</body>
+
+</html>
