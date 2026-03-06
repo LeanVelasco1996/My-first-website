@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Silver Moon Apparel</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Font (elegant like Figma) -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .font-display {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+</head>
+
+<body class="bg-[#cfc3e6] text-gray-800 min-h-screen">
+
+    <!-- NAVBAR (FIXED) -->
+    <nav
+        class="fixed top-4 left-1/2 -translate-x-1/2 z-50 w-[95%] max-w-[1280px] flex items-center justify-between bg-white/70 backdrop-blur-md rounded-2xl px-6 py-4 shadow-sm">
+        <div class="text-2xl">🌙</div>
+        <div class="flex gap-8 text-sm md:text-base">
+            <a href="#" class="hover:opacity-70">Home</a>
+            <a href="#products" class="hover:opacity-70">Products</a>
+            <a href="#about" class="hover:opacity-70">About</a>
+            <a href="#contact" class="hover:opacity-70">Contacts</a>
+        </div>
+
+        <!-- Cart -->
+        <button onclick="toggleCart()" class="relative">
+            🛒
+            <span id="cartCount" class="absolute -top-2 -right-2 bg-black text-white text-xs rounded-full px-1">0</span>
+        </button>
+    </nav>
+
+    <!-- CONTAINER -->
+    <div class="max-w-[1280px] mx-auto px-4 pt-32 pb-6 min-h-screen flex flex-col">
+
+        <!-- HERO / SLIDER -->
+        <section class="relative h-screen rounded-3xl overflow-hidden">
+            <div id="slider" class="flex transition-transform duration-500 h-full">
+                <img class="w-full h-full object-cover"
+                    src="https://images.unsplash.com/photo-1520975922322-0e1c2c1c2c4c?q=80&w=1600&auto=format&fit=crop" />
+                <img class="w-full h-full object-cover"
+                    src="https://images.unsplash.com/photo-1495121605193-b116b5b09a45?q=80&w=1600&auto=format&fit=crop" />
+                <img class="w-full h-full object-cover"
+                    src="https://images.unsplash.com/photo-1503342217505-b0a15cf70489?q=80&w=1600&auto=format&fit=crop" />
+                <img class="w-full h-full object-cover"
+                    src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?q=80&w=1600&auto=format&fit=crop" />
+                <img class="w-full h-full object-cover"
+                    src="https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?q=80&w=1600&auto=format&fit=crop" />
+                <img class="w-full h-full object-cover"
+                    src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=1600&auto=format&fit=crop" />
+                <img class="w-full h-full object-cover"
+                    src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?q=80&w=1600&auto=format&fit=crop" />
+            </div>
+
+            <div class="absolute inset-0 bg-white/60"></div>
+
+            <div class="absolute inset-0 flex flex-col items-center justify-center text-center px-4">
+                <h1 class="font-display text-4xl md:text-6xl mb-6">Silver Moon Apparel</h1>
+                <a href="#products"
+                    class="border border-black rounded-full px-6 py-2 bg-white hover:bg-black hover:text-white transition">
+                    get yours now →
+                </a>
+            </div>
+        </section>
+
+        <!-- PRODUCTS -->
+        <section id="products" class="h-[80vh] mb-50 flex items-center mt-12">
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 w-full"></div>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about"
+            class="h-screen flex items-center mt-14 bg-white/60 backdrop-blur-md rounded-3xl p-8 leading-relaxed">
+            <div>
+                <h2 class="font-display text-2xl mb-4">About Silver Moon Apparel</h2>
+                <p>
+                    Silver Moon Apparel is a fashion brand committed to delivering beautifully crafted clothing that
+                    combines timeless elegance with modern style.
+                </p>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="h-screen flex items-center mt-14 bg-white/60 backdrop-blur-md rounded-3xl p-8">
+            <div class="grid md:grid-cols-2 gap-8 w-full">
+
+                <div>
+                    <h2 class="font-display text-2xl mb-4">Contact Us:</h2>
+                    <input class="w-full mb-3 p-3 rounded-xl border" placeholder="Name:" />
+                    <input class="w-full mb-3 p-3 rounded-xl border" placeholder="Email:" />
+                    <input class="w-full mb-3 p-3 rounded-xl border" placeholder="Order no:" />
+                    <textarea rows="5" class="w-full mb-3 p-3 rounded-xl border" placeholder="Message:"></textarea>
+                    <button
+                        class="border border-black rounded-full px-6 py-2 bg-white hover:bg-black hover:text-white transition">Send
+                        Message</button>
+                </div>
+
+                <div>
+                    <h2 class="font-display text-2xl mb-4">Reach Us:</h2>
+                    <p><strong>Email:</strong> SilvermoonApparel@gmail.com</p>
+                    <p><strong>Facebook:</strong> SilvermoonApparel</p>
+                    <p><strong>Instagram:</strong> SilvermoonApparel</p>
+                    <p><strong>Twitter:</strong> SilvermonnApparel</p>
+                    <p><strong>TikTok:</strong> SilvermoonApparel</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="mt-14 bg-gray-200 rounded-3xl p-8 grid md:grid-cols-2 gap-8 text-sm">
+            <div>
+                <h4 class="font-semibold mb-2">Costumer Services</h4>
+                <p>Shipping info</p>
+                <p>Return Policy</p>
+                <p>Contact Us</p>
+                <p>FAQ</p>
+            </div>
+            <div>
+                <h4 class="font-semibold mb-2">Privacy & Terms</h4>
+                <p>Privacy policy</p>
+                <p>Terms and Conditions</p>
+                <p>Manage Cookies</p>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- CART PANEL -->
+    <div id="cartPanel" class="fixed right-4 top-24 w-72 bg-white rounded-2xl shadow-xl p-4 hidden z-50">
+        <h3 class="font-semibold mb-2">Cart</h3>
+        <ul id="cartItems" class="text-sm space-y-1"></ul>
+        <p class="mt-2 font-semibold">Total: $<span id="cartTotal">0</span></p>
+    </div>
+
+    <script>
+        // ===== SLIDER =====
+        let slideIndex = 0;
+        const slider = document.getElementById('slider');
+        const totalSlides = 7;
+
+        setInterval(() => {
+            slideIndex = (slideIndex + 1) % totalSlides;
+            slider.style.transform = `translateX(-${slideIndex * 100}%)`;
+        }, 3500);
+
+        // ===== PRODUCTS ARRAY =====
+        const products = [
+            {
+                name: 'Classic Dress',
+                price: 5000,
+                desc: 'Elegant modern style piece.',
+                img: 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=1200&auto=format&fit=crop'
+            },
+            {
+                name: 'Elegant Silk Top',
+                price: 50000,
+                desc: 'Premium crafted silk wear.',
+                img: 'https://images.unsplash.com/photo-1520975922322-0e1c2c1c2c4c?q=80&w=1200&auto=format&fit=crop'
+            },
+            {
+                name: 'Elegant Silk Top',
+                price: 50000,
+                desc: 'Premium crafted silk wear.',
+                img: 'https://images.unsplash.com/photo-1520975922322-0e1c2c1c2c4c?q=80&w=1200&auto=format&fit=crop'
+            },
+            {
+                name: 'Elegant Silk Top',
+                price: 50000,
+                desc: 'Premium crafted silk wear.',
+                img: 'https://images.unsplash.com/photo-1520975922322-0e1c2c1c2c4c?q=80&w=1200&auto=format&fit=crop'
+            },
+            {
+                name: 'Elegant Silk Top',
+                price: 50000,
+                desc: 'Premium crafted silk wear.',
+                img: 'https://images.unsplash.com/photo-1520975922322-0e1c2c1c2c4c?q=80&w=1200&auto=format&fit=crop'
+            },
+            {
+                name: 'Modern Jacket',
+                price: 10000,
+                desc: 'Contemporary fashion statement.',
+                img: 'https://images.unsplash.com/photo-1503342217505-b0a15cf70489?q=80&w=1200&auto=format&fit=crop'
+            }
+        ];
+
+        const productsContainer = document.querySelector('#products .grid');
+
+        function renderProducts() {
+            productsContainer.innerHTML = '';
+            products.forEach(p => {
+                productsContainer.innerHTML += `
+                    <div class="bg-gray-200 rounded-2xl p-4 shadow-sm">
+                        <img class="w-full h-56 object-cover rounded-xl" src="${p.img}" />
+                        <h3 class="mt-3 font-medium">${p.name}</h3>
+                        <p class="text-sm opacity-70">${p.desc}</p>
+                        <div class="flex justify-between items-center mt-3">
+                            <span class="font-semibold">$${p.price.toLocaleString()}</span>
+                            <button onclick="addToCart('${p.name}',${p.price})"
+                                class="border border-black rounded-full px-4 py-1 text-sm hover:bg-black hover:text-white transition">buy →</button>
+                        </div>
+                    </div>
+                `;
+            });
+        }
+
+        renderProducts();
+
+        // ===== CART =====
+        let cart = [];
+
+        function addToCart(name, price) {
+            cart.push({ name, price });
+            renderCart();
+        }
+
+        function renderCart() {
+            const list = document.getElementById('cartItems');
+            const totalEl = document.getElementById('cartTotal');
+            const countEl = document.getElementById('cartCount');
+
+            list.innerHTML = '';
+            let total = 0;
+
+            cart.forEach(item => {
+                total += item.price;
+                const li = document.createElement('li');
+                li.textContent = `${item.name} — $${item.price.toLocaleString()}`;
+                list.appendChild(li);
+            });
+
+            totalEl.textContent = total.toLocaleString();
+            countEl.textContent = cart.length;
+        }
+
+        function toggleCart() {
+            document.getElementById('cartPanel').classList.toggle('hidden');
+        }
+    </script>
+
+</body>
+
+</html>

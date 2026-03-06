@@ -4,28 +4,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Tic-Tac-Toe-Vue</title>
+    <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
-        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
-        crossorigin="anonymous" referrerpolicy="no-referrer">
-    <title>Document</title>
 </head>
 
 <body>
     <div id="app">
 
-        <div class="flex items-center justify-center h-screen bg-blue-100">
+        <div class="flex items-center justify-center h-screen bg-black/20">
             <div>
 
-                <div class="grid grid-cols-3 bg-rose-500 p-8 rounded-xl">
+                <div class="grid grid-cols-3 bg-blue-500 p-10 rounded-xl">
                     <div v-for="(row, rowIndex) in boardCells" :key="rowIndex">
                         <div v-for="(cell, colIndex) in row" :key="colIndex" @click="cellClicked(rowIndex, colIndex)"
                             class="flex items-center
-                        justify-center m-2 w-24 h-24 bg-gray-200 rounded-xl shadow-md text-4xl
+                        justify-center m-2 w-24 h-24 bg-gray-200 rounded-xl shadow-lg text-4xl
                         font-bold cursor-pointer" :class="{
-                            'text-rose-300': cell==='X',
-                            'text-green-300': cell==='O'
+                            'text-red-600': cell==='X',
+                            'text-blue-600': cell==='O'
                         }">
                             {{cell}}
                         </div>
@@ -37,35 +34,93 @@
         </div>
 
     </div>
+
     <script>
         Vue.createApp({
-            data(){
-                return{
-                    boardcells: [
-                        ["","",""],
-                        ["","",""],
-                        ["","",""]
+            data() {
+                return {
+                    // global
+                    boardCells: [
+                        ["", "", ""],
+                        ["", "", ""],
+                        ["", "", ""]
                     ],
                     currentPlayer: "X",
                     message: "Lets Play!"
+
                 }
             },
-              methods: {
+
+            methods: {
 
                 cellClicked(row, col) {
                     if (this.boardCells[row][col] === "") {
                         this.boardCells[row][col] = this.currentPlayer;
                         if (this.isWinner(this.currentPlayer)) {
-                            this.message = `Player ${this.currentPlayer} wins!`;
+                            this.message = `Congrats ${this.currentPlayer} wins!`;
                             setTimeout(() => {
                                 this.resetTheGame();
                             }, 1500);
+                        } else {
+                            if (this.currentPlayer === 'X') {
+                                this.currentPlayer = 'O';
+                                this.message = `Player ${this.currentPlayer} turns`
+                            } else {
+                                this.currentPlayer = 'X';
+                                this.message = `Player ${this.currentPlayer} turns`
+                            }
                         }
                     }
+                },
+
+                isWinner(user) {
+                    // para row
+                    for (let row = 0; row < this.boardCells.length; row++) {
+                        if (this.boardCells[row][0] == user
+                            && this.boardCells[row][1] == user
+                            && this.boardCells[row][2] == user) {
+                            return true;
+                        }
+                    }
+                    // para columns
+                    for (let col = 0; col < 3; col++) {
+                        if (this.boardCells[0][col] == user
+                            && this.boardCells[1][col] == user
+                            && this.boardCells[2][col] == user) {
+                            return true;
+                        }
+                    }
+                    // para diagonals
+                    if (this.boardCells[0][0] == user
+                        && this.boardCells[1][1] == user
+                        && this.boardCells[2][2] == user) {
+                        return true;
+                    }
+                    if (this.boardCells[0][2] == user
+                        && this.boardCells[1][1] == user
+                        && this.boardCells[2][0] == user) {
+                        return true;
+                    }
+                    return false;
+                },
+                resetTheGame() {
+                    this.boardCells = [
+                        ["", "", ""],
+                        ["", "", ""],
+                        ["", "", ""]
+                    ];
+                    this.message = "Let's Play!";
                 }
             }
+
+
         }).mount('#app')
     </script>
-</body>
+   
+
+
+    </script>
+
+    <body>
 
 </html>

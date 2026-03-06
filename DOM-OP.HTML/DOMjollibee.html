@@ -4,99 +4,131 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
-        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
 
-    <title>Document</title>
-    <style>
-        /* @media-screen and(min-wid : 764px) {} */
-    </style>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+
+    <title>Responsive Jollibee</title>
 
 </head>
 
 <body>
-    <div>
-        <nav class=>
-            <div class="flex justify-around ">
-                <div>
-                    <img class="c1 h-[9vh] w-[10vw] mx-[9] my[10]"
-                        src="https://th.bing.com/th/id/OIP.AO0K6SNlqe8aFZ5RgoGkLwHaD4?w=330&h=180&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1"
-                        alt="">
-                </div>
-                <div class=" pt-8 lg:block md:hidden sm:hidden @xs:hidden">
-                    <ul class="c1 font-bold flex gap-15 text-2xl ">
-                        <li>Menu</li>
-                        <li>Locations</li>
-                        <li>Rewards</li>
-                        <li>Franchising</li>
-                        <li>Catering</li>
-                        <li>Merch</li>
-                    </ul>
-                </div>
-                <div class="flex justify-end gap-5 text-2xl pt-8">
-                    <h1>Sign in</h1><i class="fa-regular fa-user pt-1 md:block sm:block"></i></h1>
-                    <i class="fa-solid fa-bag-shopping pt-1"></i>
-                </div>
-            </div>
-        </nav>
-    </div>
-    <div class="flex justify-center gap-10 bg-red-700 py-[3vh] w-max-full">
-        <div>
-            <p class="font-semibold text-2xl pt-2 text-white"><i
-                    class="fa-solid fa-location-dot text-yellow-300"></i>Choose a location to order</p>
-        </div>
-        <div>
-            <button class="border-2 border-yellow-300 bg-yellow-300 rounded-full px-5 py-3 w-[10vw]  md:w-full">Order
-                now</button>
-        </div>
-    </div>
-    <div class="flex justify-between md:flex">
-        <div class="gap-5 pt-25 pl-50">
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="flex justify-between items-center px-5 lg:px-20 py-4">
+
             <div>
-                <img src="https://ca.jollibeefoods.com/_next/image?url=https%3A%2F%2Fjollibee-prod-media.s3.us-west-2.amazonaws.com%2FJB_Katseye_Shared_Dream_Logo_128x128_ea67f87775.png&w=280&q=75"
-                    alt="">
+                <img class="h-[7vh]" src="https://th.bing.com/th/id/OIP.AO0K6SNlqe8aFZ5RgoGkLwHaD4?w=330&h=180" alt="">
             </div>
-            <div class="font-semibold text-red-700">
-                <p>For a Limited Time: Only on JollibeeFoods.com, App, and In-Store</p>
+
+            <!-- MENU -->
+            <div class="hidden lg:flex">
+                <ul class="font-bold flex gap-10 text-lg">
+                    <li>Menu</li>
+                    <li>Locations</li>
+                    <li>Rewards</li>
+                    <li>Franchising</li>
+                    <li>Catering</li>
+                    <li>Merch</li>
+                </ul>
             </div>
-            <div class="font-bold text-7xl gap-5">
-                <h1>KATSEYE<br> Special: KBBQ<br> Fried Chicken</h1>
+
+            <div class="flex gap-5 text-xl items-center">
+                <h1 class="hidden md:block">Sign in</h1>
+                <i class="fa-regular fa-user"></i>
+                <i class="fa-solid fa-bag-shopping"></i>
             </div>
-            <div class="font-bold text-2xl text-white pt-5">
-                <button class="border-2 bg-red-700 py-3 px-5  w-50 rounded-full">Order now</button>
-            </div>
+
         </div>
-        <div>
-            <div class="">
-                <img class="md:w-[39vw] h-[90vh] mr-[20vh] md:h-full"
-                    src="https://ca.jollibeefoods.com/_next/image?url=https%3A%2F%2Fjollibee-prod-media.s3.us-west-2.amazonaws.com%2FJB_1883_Katseye_KBBQ_Ver_1_1080x1080_07bec6ee8e.jpg&w=1024&q=75"
-                    alt="">
-            </div>
-        </div>
+    </nav>
+
+    <!-- ORDER BAR -->
+    <div class="flex flex-col md:flex-row items-center justify-center gap-5 bg-red-700 py-4 px-5 text-center">
+
+        <p class="font-semibold text-lg md:text-2xl text-white">
+            <i class="fa-solid fa-location-dot text-yellow-300"></i>
+            Choose a location to order
+        </p>
+
+        <button class="border-2 border-yellow-300 bg-yellow-300 rounded-full px-6 py-2 w-full md:w-auto">
+            Order now
+        </button>
+
     </div>
-    <div class="flex justify-center gap-30">
-        <div>
-            <img src="https://ca.jollibeefoods.com/_next/image?url=https%3A%2F%2Fjollibee-prod-media.s3.us-west-2.amazonaws.com%2FJB_1676_Loyalty_Rewards_April_Campaign_10_OFF_960x600_6bd0919ef2_fa5dadd66b.webp&w=728&q=75"
+
+    <!-- HERO SECTION -->
+    <div class="flex flex-col lg:flex-row items-center justify-between px-6 lg:px-20 py-10 gap-10">
+
+        <div class="text-center lg:text-left max-w-xl">
+
+            <img src="https://ca.jollibeefoods.com/_next/image?url=https%3A%2F%2Fjollibee-prod-media.s3.us-west-2.amazonaws.com%2FJB_Katseye_Shared_Dream_Logo_128x128_ea67f87775.png&w=280&q=75"
                 alt="">
+
+            <p class="font-semibold text-red-700 mt-4">
+                For a Limited Time: Only on JollibeeFoods.com, App, and In-Store
+            </p>
+
+            <h1 class="font-bold text-3xl md:text-5xl lg:text-7xl mt-4">
+                KATSEYE<br>Special: KBBQ<br>Fried Chicken
+            </h1>
+
+            <button class="border-2 bg-red-700 text-white py-3 px-6 mt-6 rounded-full">
+                Order now
+            </button>
+
         </div>
-        <div class="pt-25">
-            <div class="text-red-700 text-2xl font-semibold pt-5">
-                <p>Jollibee Rewards</p>
-            </div>
-            <div>
-                <h1 class="font-semibold text-7xl pt-5">Spend $10, Get $5 Off</h1>
-            </div>
-            <div class="text-2xl pt-5 font-semibold">
-                <h1>Exclusive to new Jollibee Rewards members who sign up<br> between 10/1-12/31. Terms and conditions apply.</h1>
-            </div>
-            <div class="flex">
-                <img class="h-50 w-auto" src="https://tse2.mm.bing.net/th/id/OIP.aaaUUyQfeO6A77-JA88hYQHaEK?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
-                <img class="h-50 w-auto" src="https://p.kindpng.com/picc/s/483-4830469_google-get-it-on-play-store-hd-png.png" alt="">
-            </div>
+
+        <div class="w-full lg:w-[40vw]">
+
+            <img class="w-full rounded-lg"
+                src="https://ca.jollibeefoods.com/_next/image?url=https%3A%2F%2Fjollibee-prod-media.s3.us-west-2.amazonaws.com%2FJB_1883_Katseye_KBBQ_Ver_1_1080x1080_07bec6ee8e.jpg&w=1024&q=75"
+                alt="">
+
         </div>
+
     </div>
+
+    <!-- REWARDS SECTION -->
+    <div class="flex flex-col lg:flex-row items-center justify-center gap-10 px-6 lg:px-20 py-10">
+
+        <div class="w-full lg:w-[40vw]">
+
+            <img class="w-full rounded-lg"
+                src="https://ca.jollibeefoods.com/_next/image?url=https%3A%2F%2Fjollibee-prod-media.s3.us-west-2.amazonaws.com%2FJB_1676_Loyalty_Rewards_April_Campaign_10_OFF_960x600_6bd0919ef2_fa5dadd66b.webp&w=728&q=75"
+                alt="">
+
+        </div>
+
+        <div class="max-w-xl text-center lg:text-left">
+
+            <p class="text-red-700 text-xl font-semibold">
+                Jollibee Rewards
+            </p>
+
+            <h1 class="font-semibold text-3xl md:text-5xl mt-4">
+                Spend $10, Get $5 Off
+            </h1>
+
+            <p class="text-lg mt-4">
+                Exclusive to new Jollibee Rewards members who sign up
+                between 10/1-12/31. Terms and conditions apply.
+            </p>
+
+            <div class="flex justify-center lg:justify-start gap-4 mt-6">
+
+                <img class="h-16" src="https://tse2.mm.bing.net/th/id/OIP.aaaUUyQfeO6A77-JA88hYQHaEK" alt="">
+
+                <img class="h-16" src="https://p.kindpng.com/picc/s/483-4830469_google-get-it-on-play-store-hd-png.png"
+                    alt="">
+
+            </div>
+
+        </div>
+
+    </div>
+
 </body>
 
 </html>

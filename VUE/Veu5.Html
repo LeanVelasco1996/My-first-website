@@ -12,7 +12,7 @@
 
 <body class="bg-gray-200">
     <div id="app">
-        <div class="flex justify-center">
+        <!-- <div class="flex justify-center">
             <div class="h-130 w-130 bg-slate-500 rounded-xl mt-60  border-5 border-purple-900" v-if="Login">
                 <div class="flex flex-col items-center mt-3">
                     <h1 class="font-bold text-2xl ">Log In</h1>
@@ -25,9 +25,9 @@
                 </div>
             </div>
         </div>
+  -->
 
-
-        <div v-if="front">
+        <!-- <div v-if="front"> -->
             <div>
                 <div class="absolute w-35 hover:w-60 duration-500 group h-screen bg-green-600 flex justify-center py-10">
                     <div
@@ -45,7 +45,7 @@
                         </nav>
                     </div>
                 </div>
-            </div>
+            </div> 
     
     
     
@@ -72,6 +72,28 @@
     
     
             <!-- students -->
+            <div v-if="paAdd" class="flex flex-col items-center" >
+        - <div class="flex justify-center pt-15 fixed top-10 insert-1300 shadow-lg">
+                    <div class="flex flex-col items-center border-5 rounded-xl bg-green-700 py-5 px-5 w-150">
+                        <input v-model="newFirst"
+                        class="bg-gray-700 w-100 mt-3 h-auto text-white rounded-xl py-5 px-5 text-2xl font-semibold"
+                        type="text" placeholder="First Name">
+                        <input v-model="newLast"
+                        class="bg-gray-700 w-100 mt-3 h-auto text-white rounded-xl py-5 px-5 text-2xl font-semibold"
+                        type="text" placeholder="Last Name">
+                        <input v-model="newAdd"
+                        class="bg-gray-700 w-100 mt-3 h-auto text-white rounded-xl py-5 px-5 text-2xl font-semibold"
+                        type="text" placeholder="Address">
+                        <input v-model="newAge"
+                        class="bg-gray-700 w-100 mt-3 h-auto text-white rounded-xl py-5 px-5 text-2xl font-semibold"
+                        type="text" placeholder="Age">
+                        <button @click="addClass"
+                        class="bg-green-900 w-100 mt-10 h-auto rounded-xl py-5 px-5 text-2xl font-semibold hover:bg-green-200">
+                        Add</button>
+                    </div>
+                </div>
+            </div>
+
             <div v-if="showClass">
                 <div class="flex flex-col items-center pt-30">
                     <h1 class="font-bold text-3xl text-green-800">The Class Of Defying {{message}}</h1>
@@ -84,7 +106,7 @@
                             <h1 class="font-bold text-2xl ">Address:</h1>
                             <h1 class="font-bold text-2xl ">Age:</h1>
                         </div>
-                        <div v-if="edit" class="flex justify-around rounded-xl hover:bg-green-200  pl-10 py-5 px-5 " v-for="student in students" @click="student">
+                        <div  class="flex justify-around rounded-xl hover:bg-green-200  pl-10 py-5 px-5 " v-for="student in students" >
                             <div class="flex justify-between gap-53">
                                 <h1 class="font-bold text-2xl">{{student.name}}</h1>
                                 <h1 class="font-bold text-2xl">{{student.last}}</h1>
@@ -97,27 +119,6 @@
                                 class="bg-green-700 w-50 mt-10 h-auto rounded-xl py-5 px-5 text-2xl font-semibold text-white hover:bg-green-400">+
                                 Student</button>
                         </div>
-                    </div>
-                </div>
-            </div>
-            <div v-if="paAdd" class="flex flex-col items-center" >
-                <div class="flex justify-center pt-15 fixed top-10 insert-1300 shadow-lg">
-                    <div class="flex flex-col items-center border-5 rounded-xl bg-green-700 py-5 px-5 w-150">
-                        <input v-model="newFirst"
-                            class="bg-gray-700 w-100 mt-3 h-auto text-white rounded-xl py-5 px-5 text-2xl font-semibold"
-                            type="text" placeholder="First Name">
-                        <input v-model="newLast"
-                            class="bg-gray-700 w-100 mt-3 h-auto text-white rounded-xl py-5 px-5 text-2xl font-semibold"
-                            type="text" placeholder="Last Name">
-                        <input v-model="newAdd"
-                            class="bg-gray-700 w-100 mt-3 h-auto text-white rounded-xl py-5 px-5 text-2xl font-semibold"
-                            type="text" placeholder="Address">
-                        <input v-model="newAge"
-                            class="bg-gray-700 w-100 mt-3 h-auto text-white rounded-xl py-5 px-5 text-2xl font-semibold"
-                            type="text" placeholder="Age">
-                        <button @click="addClass"
-                            class="bg-green-900 w-100 mt-10 h-auto rounded-xl py-5 px-5 text-2xl font-semibold hover:bg-green-200">
-                            Add</button>
                     </div>
                 </div>
             </div>
@@ -141,7 +142,7 @@
                     backHome: true,
                     paAdd: false,
                     front:false,
-                    Login:true,
+                    Login:false,
                     
                     
 
@@ -154,11 +155,7 @@
                     Email:"",
                     Pass:"",
 
-                    editFirst:"",
-                    editLast:"",
-                    editAdd:"",
-                    editAge:"",
-
+                 
 
 
 

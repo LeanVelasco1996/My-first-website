@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>FloorLife.com</title>
+    <script src="https://unpkg.com/flowbite@1.4.0/dist/flowbite.js"></script>
+    <script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+
+</head>
+
+<body class="bg-slate-900">
+    <div id="app" class="">
+        <nav class="bg-slate-900 h-24 w-full relative">
+            <div class="flex gap-8 pt-2">
+                <div>
+                    <div class="pl-30">
+                        <div class="flex gap-10">
+                            <h1 class="font-semibold text-xs text-white">FLOOR</h1>
+                            <div class="border-1 border-white text-center rounded-full w-5 h-5">
+                                <h1 class="text-white text-center text-xs ">c</h1>
+                            </div>
+                        </div>
+                        <h1 class="text-white text-5xl font-semibold pl-3">life</h1>
+                    </div>
+                </div>
+                <div class="mt-4">
+                    <ul class="flex gap-10">
+                        <li class="text-white font-semibold text-2xl">PVC floors</li>
+                        <li class="text-white font-semibold text-2xl">Laminate</li>
+                        <li class="text-white font-semibold text-2xl">Parquet</li>
+                        <li class="text-white font-semibold text-2xl">Wall panels</li>
+                        <li class="text-white font-semibold text-2xl">Rugs</li>
+                        <li class="text-white font-semibold text-2xl">Staircase renovation</li>
+                    </ul>
+                </div>
+                <div class="pl-35 flex">
+                    <input class="w-80 h-15 text-gray-500 bg-white text-center " type="text"
+                        placeholder="What are you looking for?">
+                    <div class="mt-4">
+                        <i class="fa-solid fa-cart-arrow-down text-white text-3xl  pl-17"></i>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <div class="absolute">
+            <div
+                class="bg-[url('https://floorlife.nl/wp-content/uploads/2025/08/header-floorlife-scaled.jpg')] bg-cover bg-center w-full h-[93vh] ">
+                <div class="pt-[65vh] pl-15">
+                    <h1 class="font-bold text-white text-8xl">The floor with a story</h1>
+                </div>
+                <div class="pl-30 mt-10">
+                    <div class="flex bg-green-300 h-18 w-70 px-5 rounded-full hover:bg-green-800 hover:text-white">
+                        <h1 class="font-bold text-2xl text-center pt-5">VIEW THE RANGE</h1>
+                        <i class="fa-solid fa-arrow-pointer text-2xl text-center pt-6 pl-5"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-slate-900 h-[100vh] w-full">
+                <div class="flex pt-10 py-10 px-10 gap-8 ">
+                    <div class="pl-20 pt-55">
+                        <div class="pl-10">
+                            <h1 class="font-extrabold text-4xl text-white">Floorlife, founders of characters</h1>
+                        </div>
+                        <div class=" mt-10 pl-10">
+                            <p class="text-white font-ligth text-2xl">
+                                An attractive interior starts with the basics. With Floorlife's floors and wall
+                                decorations,
+                                you can
+                                <br>
+                                add character and warmth to any room in the house. Whether you go for a calm, minimalist
+                                look or a
+                                <br>
+                                distinct and lively style, you will always find a floor or wall decoration that suits
+                                you.
+                                From <br>
+                                natural parquet and maintenance-friendly laminate to lifelike PVC floors, warm rugs,
+                                timeless <br>
+                                staircase renovation and stylish wall panels. <br>
+                            </p>
+                        </div>
+                        <div class="h-auto w-full mt-10 pl-10">
+                            <p class="text-white font-ligth text-2xl">
+                                The Floorlife collection fits in perfectly with the latest living trends and offers
+                                plenty
+                                of <br>
+                                inspiration for every interior. Our stylists follow the latest living trends and ensure
+                                that
+                                each <br>
+                                collection is a combination of appearance and comfort. So you not only enjoy a beautiful
+                                interior, <br>
+                                but also convenience. With Floorlife you create an interior that completely matches who
+                                you
+                                are and <br>
+                                how you live. <br>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="pt-10">
+                        <div class="flex gap-8">
+                            <div class="">
+                                <img class="h-[78vh]"
+                                    src="https://floorlife.nl/wp-content/uploads/2025/08/balk-blok-1.jpg" alt="">
+                            </div>
+                            <div>
+                                <img class="mt-10 h-[78vh]"
+                                    src="https://floorlife.nl/wp-content/uploads/2025/08/balk-blok-2.jpg" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class=" h-[80vh] w-full pt-10">
+                    <div class="pl-38 ">
+                        <h1 class="font-extrabold text-4xl text-white">View our characteristics collection</h1>
+                    </div>
+                    <div class="pt-25">
+                        <div class="w-[70vw] h-[80vh] mx-auto">
+
+                            <div id="default-carousel" class="relative rounded-lg overflow-hidden shadow-lg"
+                                data-carousel="static">
+                                <!-- Carousel wrapper -->
+                                <div class="relative h-[75vh]" data-carousel-inner>
+                                    <!-- Item 1 -->
+                                    <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                        <img src="https://floorlife.nl/wp-content/uploads/2025/09/pvc-blok-1.jpg"
+                                            class="object-cover w-full h-full" alt="Slide 1">
+
+                                    </div>
+                                    <!-- Item 2 -->
+                                    <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                        <img src=" https://floorlife.nl/wp-content/uploads/2025/09/laminaat-blok-2.jpg"
+                                            class="object-cover w-full h-full" alt="Slide 2">
+                                    </div>
+                                    <!-- Item 3 -->
+                                    <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                        <img src="https://floorlife.nl/wp-content/uploads/2025/09/parket-blok-1.jpg"
+                                            class="object-cover w-full h-full" alt="Slide 3">
+                                    </div>
+                                    <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                        <img src="https://floorlife.nl/wp-content/uploads/2025/09/wandpanelen-blok-2.jpg"
+                                            class="object-cover w-full h-full" alt="Slide 3">
+                                    </div>
+                                    <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                        <img src="https://floorlife.nl/wp-content/uploads/2025/09/blok-vloerkleden.jpg"
+                                            class="object-cover w-full h-full" alt="Slide 3">
+                                    </div>
+                                    <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                        <img src="https://floorlife.nl/wp-content/uploads/2025/08/video-thumbnail.jpg"
+                                            class="object-cover w-full h-full" alt="Slide 3">
+                                    </div>
+                                </div>
+                                <!-- Slider indicators -->
+                                <div class="flex absolute bottom-5 left-1/2 z-30 -translate-x-1/2 space-x-2"
+                                    data-carousel-indicators>
+                                    <button type="button"
+                                        class="w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400 focus:outline-none focus:bg-gray-400 transition"></button>
+                                    <button type="button"
+                                        class="w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400 focus:outline-none focus:bg-gray-400 transition"></button>
+                                    <button type="button"
+                                        class="w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400 focus:outline-none focus:bg-gray-400 transition"></button>
+                                </div>
+                                <!-- Slider controls -->
+                                <button type="button"
+                                    class="flex absolute top-1/2 left-3 z-40 items-center justify-center w-10 h-10 bg-gray-200/50 rounded-full hover:bg-gray-300 focus:outline-none transition"
+                                    data-carousel-prev>
+                                    <svg class="w-5 h-5 text-gray-600" fill="none" stroke="currentColor"
+                                        viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M15 19l-7-7 7-7"></path>
+                                    </svg>
+                                </button>
+                                <button type="button"
+                                    class="flex absolute top-1/2 right-3 z-40 items-center justify-center w-10 h-10 bg-gray-200/50 rounded-full hover:bg-gray-300 focus:outline-none transition"
+                                    data-carousel-next>
+                                    <svg class="w-5 h-5 text-gray-600" fill="none" stroke="currentColor"
+                                        viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M9 5l7 7-7 7">
+                                        </path>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="pt-[100vh] flex justify-center">
+                <div class="flex gap-20">
+                    <div class="">
+                        <img class="w-[40vw] h-[50vh]"
+                            src="https://floorlife.nl/wp-content/uploads/2025/08/video-thumbnail.jpg" alt="">
+                    </div>
+                    <div class="pt-15">
+                        <div class="">
+                            <h1 class="text-white text-1xl font-bold">EVERYTHING THAT YOOU LOOKING FOR</h1>
+                        </div>
+                        <div>
+                            <h1 class="font-extrabold text-white text-5xl">Floorlife, brings your interior to life</h1>
+                        </div>
+                        <div class="h-auto w-full mt-10 ">
+                            <p class="text-white font-ligth text-2xl">
+                                Floorlife floors and wall decoration go hand in hand with nature and bring your living
+                                space
+                                <br>
+                                to life. A Floorlife floor and wall decoration is true-to-life, stylish, characteristic
+                                and
+                                <br>
+                                in every living space. With our love for floors, wall decoration and interiors, we try
+                                to
+                                <br>
+                                match the lively, natural feeling of home. Whether you have a pleasant evening with
+                                friends,
+                                <br>
+                                your family over or your (grand)children play on the floor, a Floorlife floor is
+                                beautiful,
+                                <br>
+                                safe for everyone's health and has just that little bit of extra character and warmth.
+                                That
+                                <br>
+                                is enjoyment as it should be. <br>
+                            </p>
+                        </div>
+                        <div class="mt-10">
+                            <div
+                                class="w-70 h-auto py-5 px-5 bg-green-300 rounded-full text-center hover:bg-green-800 hover:text-white">
+                                <button class=" text-3xl">Get Inspired</button>
+                                <i class="fa-solid fa-arrow-pointer text-2xl text-center  pl-5"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <div class=" h-[100vh] w-full pt-10">
+                    <div class="pl-38 ">
+                        <h1 class="font-extrabold text-4xl text-white">Inspiring ideas to make your house a home</h1>
+                    </div>
+                    <div class="pt-25">
+                        <div class="w-[50vw] h-[100vh] mx-auto">
+
+                            <div id="default-carousel" class="relative rounded-lg overflow-hidden shadow-lg"
+                                data-carousel="static">
+                                <!-- Carousel wrapper -->
+                                <div class="relative h-[75vh]" data-carousel-inner>
+                                    <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                        <img src="https://floorlife.nl/wp-content/uploads/2025/08/carousel-binnenkijken.jpg"
+                                            class="object-cover w-full h-full" alt="Slide 1">
+                                    </div>
+                                    <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                        <img src="https://floorlife.nl/wp-content/uploads/2025/09/carousel-blog.jpg"
+                                            class="object-cover w-full h-full" alt="Slide 2">
+                                    </div>
+                                    <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                        <img src="https://floorlife.nl/wp-content/uploads/2025/08/carousel-vloerretour.jpg"
+                                            class="object-cover w-full h-full" alt="Slide 3">
+                                    </div>
+                                    <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                        <img src="https://floorlife.nl/wp-content/uploads/2025/09/brochures.jpg"
+                                            class="object-cover w-full h-full" alt="Slide 3">
+                                    </div>
+                                    <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                        <img src="https://floorlife.nl/wp-content/uploads/2025/08/carousel-influencers.jpg"
+                                            class="object-cover w-full h-full" alt="Slide 3">
+                                    </div>
+                                    <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                        <img src="https://floorlife.nl/wp-content/uploads/2025/08/carousel-AI-Tool.jpg"
+                                            class="object-cover w-full h-full" alt="Slide 3">
+                                    </div>
+                                    <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                        <img src="https://floorlife.nl/wp-content/uploads/2025/08/carousel-roomplanner.jpg"
+                                            class="object-cover w-full h-full" alt="Slide 3">
+                                    </div>
+                                    <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                        <img src="https://floorlife.nl/wp-content/uploads/2025/09/trapconfigurator-1.jpg"
+                                            class="object-cover w-full h-full" alt="Slide 3">
+                                    </div>
+                                    <div class="hidden duration-700 ease-in-out" data-carousel-item>
+                                        <img src="https://floorlife.nl/wp-content/uploads/2025/09/trapconfigurator-1.jpg"
+                                            class="object-cover w-full h-full" alt="Slide 3">
+                                    </div>
+                                </div>
+                                <!-- Slider indicators -->
+                                <div class="flex absolute bottom-5 left-1/2 z-30 -translate-x-1/2 space-x-2"
+                                    data-carousel-indicators>
+                                    <button type="button"
+                                        class="w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400 focus:outline-none focus:bg-gray-400 transition"></button>
+                                    <button type="button"
+                                        class="w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400 focus:outline-none focus:bg-gray-400 transition"></button>
+                                    <button type="button"
+                                        class="w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400 focus:outline-none focus:bg-gray-400 transition"></button>
+                                </div>
+                                <!-- Slider controls -->
+                                <button type="button"
+                                    class="flex absolute top-1/2 left-3 z-40 items-center justify-center w-10 h-10 bg-gray-200/50 rounded-full hover:bg-gray-300 focus:outline-none transition"
+                                    data-carousel-prev>
+                                    <svg class="w-5 h-5 text-gray-600" fill="none" stroke="currentColor"
+                                        viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M15 19l-7-7 7-7"></path>
+                                    </svg>
+                                </button>
+                                <button type="button"
+                                    class="flex absolute top-1/2 right-3 z-40 items-center justify-center w-10 h-10 bg-gray-200/50 rounded-full hover:bg-gray-300 focus:outline-none transition"
+                                    data-carousel-next>
+                                    <svg class="w-5 h-5 text-gray-600" fill="none" stroke="currentColor"
+                                        viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M9 5l7 7-7 7">
+                                        </path>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <div class="pl-35">
+                    <h1 class="font-extrabold text-4xl text-white">Interior stories: discover your living style</h1>
+                </div>
+                <div class="flex justify-center mt-10">
+                    <div class="flex gap-6 px-5 py-5">
+                        <div class="">
+                            <img class="w-[10vw] h-[65vh] hover:blur"
+                                src="https://images.unsplash.com/photo-1742264636180-7d51dd7cb30c?q=80&w=986&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                alt="">
+                        </div>
+                        <div>
+                            <img class="w-[20vw] h-[65vh] hover:blur"
+                                src="https://images.unsplash.com/photo-1505843694770-3461f546bd8f?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                alt="">
+                        </div>
+                        <div>
+                            <img class="w-[20vw] h-[65vh] hover:blur"
+                                src="https://images.unsplash.com/photo-1707291173825-41e76f6cddc4?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NjR8fGZsb29yJTIwaW50ZXJpb3J8ZW58MHx8MHx8fDA%3D"
+                                alt="">
+                        </div>
+                        <div>
+                            <img class="w-[20vw] h-[65vh] hover:blur"
+                                src="https://images.unsplash.com/photo-1742264636180-7d51dd7cb30c?q=80&w=986&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                alt="">
+                        </div>
+                        <div>
+                            <img class="w-[10vw] h-[65vh] hover:blur"
+                                src="https://plus.unsplash.com/premium_photo-1673038752566-2b7c1f9477ee?q=80&w=686&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="flex justify-center mt-[20vh]">
+                <div class="flex justify-center">
+                    <div class="w-[90vw] h-auto py-10 px-10 bg-slate-800">
+                        <div>
+                            <h1 class="font-extrabold text-5xl text-white">The place for floor inspiration!</h1>
+                        </div>
+                        <div class="flex gap-10 mt-10">
+                            <p class="text-white font-semibold text-2xl">A look inside the characteristic homes of
+                                others.
+                                At Floorlife you will find countless possibilities and ideas
+                                <br> to take yourinterior to the next level.
+                            </p>
+                            <div
+                                class="w-100 h-auto py-5 px-5 bg-green-300 rounded-full text-center hover:bg-green-800 hover:text-white">
+                                <button class=" text-2xl font-bold">FIND YOUR INSPIRATION</button>
+                                <i class="fa-solid fa-arrow-pointer text-2xl text-center  pl-5"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-[20vh]">
+                <div class="flex justify-center">
+                    <div class="flex gap-40">
+                        <div>
+                            <div>
+                                <h1 class="font-extrabold text-5xl text-white">The reasons to choose a Floorlife floor
+                                </h1>
+                            </div>
+                            <div class="mt-10">
+                                <div class="border-b-2 w-[44vw] border-white">
+                                    <h1 class="text-white text-2xl pb-[3vh]">Unique patterns through craftsmanship<i
+                                            class="fa-solid fa-plus pl-[20vw]"></i></h1>
+                                </div>
+                                <div class="border-b-2 w-[44vw] border-white mt-9">
+                                    <h1 class="text-white text-2xl pb-[3vh]">Sustainability as a starting point<i
+                                            class="fa-solid fa-plus pl-[24vw]"></i></h1>
+                                </div>
+                                <div class="border-b-2 w-[44vw] border-white mt-9">
+                                    <h1 class="text-white text-2xl pb-[3vh]">Handles for the perfect floor<i
+                                            class="fa-solid fa-plus pl-[26vw]"></i></h1>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <img class="w-[55vh]" src="https://floorlife.nl/wp-content/uploads/2025/08/accordeon-1.jpg"
+                                alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="flex justify-center mt-30">
+                <div
+                    class="bg-[url('https://floorlife.nl/wp-content/uploads/2025/06/3cd02a2e4d697bee659ecd91bbf9af91468f1bbc.png')] bg-cover bg-center w-[91vw] h-auto py-10 px-15">
+                    <div class="mt-20 mb-20 flex justify-center">
+                        <div class="flex gap-20">
+                            <div>
+                                <div>
+                                    <h1 class="font-bold text-2xl text-white">ALWAYS A PROFESSIONAL CLOSE BY</h1>
+                                </div>
+                                <div class="mt-8">
+                                    <h1 class="font-extrabold text-5xl text-white">Find a point of sale near you</h1>
+                                </div>
+                            </div>
+                            <div class="flex gap-7 mt-11">
+                                <div class="">
+                                    <div class="pt-5 text-3xl px-5 py-5 w-[25vw] h-[7vh] bg-white ">
+                                        <i class="fa-solid fa-magnifying-glass"></i>
+                                        <input type="text" placeholder="Seach Location">
+                                    </div>
+                                </div>
+                                <div>
+                                    <input class="bg-green-300 text-center h-[7vh] text-3xl" type="text"
+                                        placeholder="Search">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="">
+                <div class="bg-stone-500 mt-50 w-full flex justify-center">
+                    <div class="mt-30 pb-70 flex gap-[20vw]">
+                        <div>
+                            <div class="pl-20 ">
+                                <div class="flex gap-10">
+                                    <h1 class="font-semibold text-3xl text-white">FLOOR</h1>
+                                    <h1
+                                        class="text-white flex rounded-full w-8 h-8 pb-3 px-3 border-1 border-white justify-center text-2xl ">
+                                        c</h1>
+                                </div>
+                                <h1 class="text-white text-9xl font-semibold pl-3">life</h1>
+                            </div>
+                            <div>
+                                <div class="pl-30">
+                                    <h1 class="font-bold text-3xl text-white">The Floor with story</h1>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex gap-20">
+                            <div class="text-white">
+                                <div>
+                                    <h1 class="text-3xl font-medium">Collection</h1>
+                                </div>
+                                <div class="text-2xl font-ligth">
+                                    <ul>
+                                        <li>PVC floors</li>
+                                        <li>Laminate floors</li>
+                                        <li>Parquet floors</li>
+                                        <li>Staircase renovation</li>
+                                        <li>Wall panels</li>
+                                        <li>Vtwonen by floorlife</li>
+                                        <li>Floor accessories</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="text-white">
+                                <div>
+                                    <h1 class="text-3xl font-medium">Inspiration</h1>
+                                </div>
+                                <div class="text-2xl font-ligth">
+                                    <ul>
+                                        <li>AI tool</li>
+                                        <li>Look inside</li>
+                                        <li>Blog</li>
+                                        <li>Brochures</li>
+                                        <li>Influencers</li>
+                                        <li>Roomplanner</li>
+                                        <li>Stair configuration</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="text-white">
+                                <div>
+                                    <h1 class="text-3xl font-medium">Floorlife</h1>
+                                </div>
+                                <div class="text-2xl font-ligth">
+                                    <ul>
+                                        <li>About us</li>
+                                        <li>Color sample</li>
+                                        <li>Interior advice</li>
+                                        <li>Floor return</li>
+                                        <li>Where to buy</li>
+                                        <li>Customer Support</li>
+                                        <li>Contact</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+    </div>
+    <script>
+        Vue.createApp({
+            data() {
+                return {
+
+
+
+
+                }
+
+            },
+            methods: {
+
+            }
+        }).mount('#app');
+    </script>
+</body>
+
+</html>
